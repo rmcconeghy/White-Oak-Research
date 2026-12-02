@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Monthly Medi-Cal enrollment in fee-for-service and managed care from 2010 to 2026, using California DHCS data.">
+  <title>Medi-Cal Enrollment by Delivery System | White Oak Research</title>
+  <link rel="stylesheet" href="../../style.css">
+  <link rel="stylesheet" href="../../research.css">
+  <link rel="stylesheet" href="study.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header>
+    <a class="brand" href="../../" aria-label="White Oak Research home">
+      <span class="mark branch-mark"><img src="../../oak-leaves.png" alt=""></span>
+      <span>White Oak<small>RESEARCH</small></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a class="nav-analyses" aria-current="page" href="../../#analyses">Analyses</a>
+      <a class="nav-writing" href="../../writing/">Writing</a>
+      <a class="nav-about" href="../../about/">About</a>
+    </nav>
+  </header>
+  <main class="study enrollment-study" id="main-content">
+    <a class="back" href="../../#analyses">← All analyses</a>
+    <h1>Medi-Cal Enrollment by Delivery System</h1>
+    <p class="enrollment-lead">California’s Medicaid program shifted heavily toward managed care. In September 2025, <strong>4.9%</strong> of Medi-Cal enrollees were in fee-for-service, down from <strong>45.4%</strong> in September 2010.</p>
+    <figure class="enrollment-figure">
+      <picture>
+        <source media="(max-width:600px)" srcset="ffs-share-mobile.png">
+        <img src="ffs-share.png" alt="Monthly fee-for-service share falls from 45.4% in September 2010 to 4.9% in September 2025. The series breaks in October 2025 and resumes with preliminary data through October 2026.">
+      </picture>
+      <figcaption>January 2010–October 2026. The line breaks at October 2025, which is absent from this file. Shading and dashes indicate preliminary months.</figcaption>
+    </figure>
+
+    <section aria-labelledby="counts">
+      <h2 id="counts">Managed care grew as fee-for-service declined</h2>
+      <p>From September 2010 to September 2025, managed care enrollment grew from 4.1 million to 13.9 million. Over the same period, fee-for-service enrollment fell from 3.4 million to about 708,000.</p>
+      <table>
+        <caption>Statewide Medi-Cal enrollment in selected months</caption>
+        <thead><tr><th scope="col">Month</th><th scope="col">Fee-for-service</th><th scope="col">Managed care</th><th scope="col">FFS share</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Sep 2010</th><td>3,385,033</td><td>4,074,961</td><td>45.4%</td></tr>
+          <tr><th scope="row">Sep 2025</th><td>708,180</td><td>13,889,830</td><td>4.9%</td></tr>
+          <tr><th scope="row">Oct 2026 (preliminary)</th><td>422,806</td><td>12,662,451</td><td>3.2%</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section aria-labelledby="transition">
+      <h2 id="transition">A baseline before the January 2027 transition</h2>
+      <p>Starting January 1, 2027, California plans to move certain members with unsatisfactory immigration status (UIS) from managed care to fee-for-service. DHCS says affected members can retain full-scope coverage by renewing on time. The statewide enrollment counts include members across immigration categories and cannot isolate the group affected by the transition. <a href="https://www.dhcs.ca.gov/providers-partners/medi-cal-fee-for-service-transition/">DHCS transition overview</a>.</p>
+    </section>
+
+    <section aria-labelledby="methods">
+      <h2 id="methods">Data and methods</h2>
+      <p>The analysis sums published county and plan counts by month and delivery system from DHCS’s Certified Eligibles Table 2. The fee-for-service share divides the fee-for-service count by the sum of the two published delivery system counts. The calculation excludes the statewide summary row and leaves suppressed cells unfilled. The resulting counts sum to within 0.04% of the statewide summary each month.</p>
+      <p>September 2025 is the latest final month in this release. October 2025 is absent here, though it appears in DHCS’s separate Fast Facts series. For April 2026, Table 2 yields 745,220 fee-for-service enrollees, compared with 742,421 in September 2026 Fast Facts. The difference remains unreconciled. <a href="https://www.dhcs.ca.gov/wp-content/uploads/2026/09/Fast-Facts.pdf#page=16">DHCS September 2026 Fast Facts</a>.</p>
+      <ul class="links">
+        <li><a href="monthly-enrollment.csv" download>Download monthly CSV</a></li>
+        <li><a href="https://data.chhs.ca.gov/dataset/8c897320-ba87-4574-bc37-bae974191c35/resource/2c28bf78-a385-4d0c-88d5-7d1eef09a5ab/download/t2_eligibility_by_delivery_system_plan_201001_oct2026.csv">DHCS source CSV</a></li>
+        <li><a href="https://github.com/rmcconeghy/White-Oak-Research/blob/main/scripts/build_medi_cal.py">Build script</a></li>
+      </ul>
+    </section>
+  </main>
+  <footer><a class="footer-brand" href="../../">White Oak Research</a><span>Rhode Island, USA</span><a href="../../contact/">Contact ↗</a></footer>
+</body>
+</html>
