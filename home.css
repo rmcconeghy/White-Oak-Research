@@ -41,6 +41,12 @@
 .tile-heading .tile-arrow{color:var(--green);justify-self:end;flex:none}
 .tile-caption{font:400 11px/1.35 var(--chart-font);color:var(--muted);margin:0}
 .tile-chart{min-height:0;min-width:0;font:400 12px/1.4 var(--chart-font);color:var(--ink)}
+.analysis-tile--wide{grid-column:1/-1}
+.enrollment-preview{display:grid;grid-template-columns:minmax(140px,1fr) minmax(0,3.5fr);align-items:center;gap:clamp(12px,2vw,24px)}
+.enrollment-stat{display:grid;gap:5px;padding-inline-start:clamp(0px,1.5vw,20px)}
+.enrollment-stat .stat-label{max-width:24ch}
+.enrollment-preview picture{display:block;min-width:0;height:100%;min-height:0}
+.enrollment-preview img{display:block;width:100%;height:100%;object-fit:contain}
 .tile-chart svg{display:block;width:100%;height:100%;overflow:hidden}
 .spending-chart{position:relative}
 .chart-loading{display:grid;place-items:center;height:100%;color:var(--muted)}
@@ -121,6 +127,11 @@
  .home-header .header-title{grid-row:2;font-size:24px;white-space:normal}
  .homepage{padding:14px 15px 50px}
  .top-analyses{gap:12px}
+ .analysis-tile--wide{height:auto;min-height:360px}
+ .enrollment-preview{grid-template-columns:1fr;gap:8px}
+ .enrollment-stat{display:flex;align-items:center;gap:10px;padding-inline-start:0}
+ .enrollment-stat .big-stat{font-size:36px}
+ .enrollment-preview img{height:auto;max-height:255px}
  .analysis-tile{padding:12px;grid-template-rows:minmax(68px,auto) minmax(0,1fr) auto}
  .map-layout{gap:10px}
  .public-row,.public-axis{grid-template-columns:95px minmax(0,1fr) 64px;gap:5px}

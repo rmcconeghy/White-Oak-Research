@@ -1,0 +1,19 @@
+.enrollment-study { padding-bottom: 48px; }
+.enrollment-lead { font-size: clamp(18px, 2.2vw, 22px); max-width: 62ch; }
+.enrollment-figure {
+  margin: 28px 0 36px;
+  padding: clamp(12px, 3vw, 24px);
+  border: 1px solid var(--outline);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+.enrollment-figure img { display: block; width: 100%; height: auto; }
+.enrollment-figure figcaption { color: var(--muted); }
+.enrollment-study section { margin-top: 36px; }
+.enrollment-study p a { text-decoration: underline; text-underline-offset: 3px; }
+.enrollment-study table { max-width: 720px; }
+.enrollment-study caption { text-align: left; color: var(--muted); margin-bottom: 8px; }
+.enrollment-study .links { list-style: none; padding: 0; }
+@media (max-width: 450px) {
+  .enrollment-study table { font-size: 12px; }
+}

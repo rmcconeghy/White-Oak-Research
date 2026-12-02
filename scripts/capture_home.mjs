@@ -27,6 +27,8 @@ try {
         });
         return {
           cards:rects,
+          gridWidth:document.querySelector(".top-analyses").getBoundingClientRect().width,
+          enrollmentChartLoaded:document.querySelector(".enrollment-preview img")?.naturalWidth > 0,
           columns:new Set(rects.map(r=>Math.round(r.x))).size,
           horizontalOverflow:document.documentElement.scrollWidth>innerWidth,
           minSvgText:textSizes.length?Math.min(...textSizes):null,
@@ -38,16 +40,18 @@ try {
       results.push({revision,width,height,errors,...metrics});
       if(revision==="after"){
         const assert=(ok,msg)=>{if(!ok)failures.push(width+"x"+height+": "+msg);};
-        assert(metrics.cards.length===4,"four cards");
+        assert(metrics.cards.length===5,"five cards");
+        assert(Math.abs(metrics.cards[0].width-metrics.gridWidth)<1,"Medi-Cal card spans the grid");
+        assert(metrics.enrollmentChartLoaded,"Medi-Cal chart loaded");
         assert(metrics.columns===(width>=900?2:1),"responsive columns");
-        assert(metrics.cards.every(r=>Math.abs(r.width-metrics.cards[0].width)<1&&Math.abs(r.height-metrics.cards[0].height)<1),"equal tile dimensions");
+        assert(metrics.cards.slice(1).every(r=>Math.abs(r.width-metrics.cards[1].width)<1&&Math.abs(r.height-metrics.cards[1].height)<1),"equal tile dimensions");
         assert(!metrics.horizontalOverflow,"horizontal overflow");
         assert(metrics.minSvgText>=11,"chart text minimum size");
         assert(metrics.chartsLoaded===2,"SVG charts loaded");
         assert(metrics.essaysOutside,"essays outside grid");
         assert(!errors.length,"no page errors");
         assert(["$1.64T","$1.12T","$0.93T","$0.56T","$1.03T","$5.28T"].every(v=>metrics.directLabels.some(t=>t.includes(v))),"source values");
-        if(width===1920)assert(metrics.cards.every(r=>r.bottom<=height),"all cards above fold");
+        if(width===1920)assert(metrics.cards[0].bottom<=height,"featured card above fold");
       }
       await page.close();
     }
