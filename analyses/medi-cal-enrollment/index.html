@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Monthly Medi-Cal enrollment in fee-for-service and managed care from 2010 to 2026, using California DHCS data.">
-  <title>Medi-Cal Enrollment by Delivery System | White Oak Research</title>
+  <meta name="description" content="Medi-Cal enrollment history and illustrative fee-for-service scenarios for the January 2027 policy transition.">
+  <title>Medi-Cal’s Fee-for-Service Reversal | White Oak Research</title>
   <link rel="stylesheet" href="../../style.css">
   <link rel="stylesheet" href="../../research.css">
   <link rel="stylesheet" href="study.css">
@@ -24,8 +24,40 @@
   </header>
   <main class="study enrollment-study" id="main-content">
     <a class="back" href="../../#analyses">← All analyses</a>
-    <h1>Medi-Cal Enrollment by Delivery System</h1>
-    <p class="enrollment-lead">California’s Medicaid program shifted heavily toward managed care. In September 2025, <strong>4.9%</strong> of Medi-Cal enrollees were in fee-for-service, down from <strong>45.4%</strong> in September 2010.</p>
+    <h1>Medi-Cal’s Fee-for-Service Reversal</h1>
+    <p class="enrollment-lead">After years of moving toward managed care, California is preparing to transfer approximately <strong>two million Medi-Cal members</strong> to fee-for-service on January 1, 2027. How large could the FFS system become, and what does that mean for access to care?</p>
+    <section aria-labelledby="scenarios">
+      <h2 id="scenarios">How large could fee-for-service become?</h2>
+      <p>DHCS estimated in September 2026 that approximately two million members would transfer on January 1, 2027. Adding that cohort to the latest final FFS count (708,180 in September 2025) implies approximately <strong>2.71 million FFS members, or 3.8 times the reference count</strong>, before subsequent enrollment changes. This is an illustrative scale estimate, not a prediction of the actual January count.</p>
+      <figure class="enrollment-figure">
+        <img src="ffs-scenarios.svg" alt="Final FFS enrollment declines through September 2025. Three illustrative scenarios jump to 2.71 million in January 2027 and diverge to 1.55–2.42 million by January 2030.">
+        <figcaption>Final monthly DHCS counts through September 2025; modeled January counts for 2027–2030. Dashed lines are assumptions, not observed enrollment. The shaded region spans selected scenarios, not a statistical confidence interval.</figcaption>
+      </figure>
+      <div style="overflow-x:auto">
+      <table>
+        <caption>Illustrative statewide FFS enrollment under three annual net-exit assumptions</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">5% exits</th><th scope="col">15% exits</th><th scope="col">25% exits</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Jan 2027</th><td>2,708,180</td><td>2,708,180</td><td>2,708,180</td></tr>
+          <tr><th scope="row">Jan 2028</th><td>2,608,180</td><td>2,408,180</td><td>2,208,180</td></tr>
+          <tr><th scope="row">Jan 2029</th><td>2,513,180</td><td>2,153,180</td><td>1,833,180</td></tr>
+          <tr><th scope="row">Jan 2030</th><td>2,422,930</td><td>1,936,430</td><td>1,551,930</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p><strong>Model:</strong> FFS(y) = 708,180 + 2,000,000 × (1 − r)<sup>y − 2027</sup>, where r is the hypothetical annual net reduction in the transferred cohort remaining in FFS. The three rates are sensitivity assumptions, not empirical estimates; no scenario is assigned a probability. Net exits can reflect eligibility changes, disenrollment, or a move to another delivery system, and are not synonymous with loss of coverage. The non-transition FFS population is held constant, and other policy changes and new enrollment are not separately modeled. The flat no-transition reference is illustrative, not a causal counterfactual estimate.</p>
+      <p><strong>Baseline uncertainty:</strong> September 2025 is the latest final month in this release. Preliminary April and October 2026 counts are 745,220 and 422,806; using these instead would give 2.75 million and 2.42 million immediately after the same assumed transfer. Actual January 2027 counts will depend on the eligible cohort, enrollment changes and reporting revisions. The aggregate historical data cannot identify the affected members.</p>
+      <p><a href="https://www.dhcs.ca.gov/dhcs-behavioral-health-stakeholder-advisory-committee/september-22-2026-ad-hoc-sac-bh-sac-joint-meeting-summary/">Source for transfer estimate: DHCS September 22, 2026 stakeholder meeting summary</a>.</p>
+    </section>
+
+    <section aria-labelledby="why">
+      <h2 id="why">Why this matters</h2>
+      <p>The change shifts responsibility from managed care plans toward a direct provider-payment system. Providers need to participate in FFS, patients need to find participating providers, and care coordination and continuity must be maintained as claims administration changes. A larger FFS population does not imply a proportional increase in visits or expenditures: utilization, provider access and service mix matter.</p>
+      <p>For operational planning, the key measures are FFS enrollment by county, active provider capacity, appointment access, continuity for high-risk patients, claims volume and processing time, and avoidable emergency utilization. The scenario range gives a starting point for capacity planning; actual enrollment and claims should be tracked against it after implementation.</p>
+      <p><a href="https://www.dhcs.ca.gov/coverage-ambassadors/medi-cal-changes-toolkit/fee-for-service-transition-faq-for-providers/">DHCS provider transition FAQ</a> · <a href="https://www.dhcs.ca.gov/coverage-ambassadors/medi-cal-changes-toolkit/fee-for-service-transition-fact-sheet/">Transition fact sheet</a>.</p>
+    </section>
+
+    <h2>Historical context: fifteen years of declining FFS share</h2>
     <figure class="enrollment-figure">
       <picture>
         <source media="(max-width:600px)" srcset="ffs-share-mobile.png">
@@ -48,14 +80,9 @@
       </table>
     </section>
 
-    <section aria-labelledby="transition">
-      <h2 id="transition">A baseline before the January 2027 transition</h2>
-      <p>Starting January 1, 2027, California plans to move certain members with unsatisfactory immigration status (UIS) from managed care to fee-for-service. DHCS says affected members can retain full-scope coverage by renewing on time. The statewide enrollment counts include members across immigration categories and cannot isolate the group affected by the transition. <a href="https://www.dhcs.ca.gov/providers-partners/medi-cal-fee-for-service-transition/">DHCS transition overview</a>.</p>
-    </section>
-
     <section aria-labelledby="methods">
       <h2 id="methods">Data and methods</h2>
-      <p>The analysis sums published county and plan counts by month and delivery system from DHCS’s Certified Eligibles Table 2. The fee-for-service share divides the fee-for-service count by the sum of the two published delivery system counts. The calculation excludes the statewide summary row and leaves suppressed cells unfilled. The resulting counts sum to within 0.04% of the statewide summary each month.</p>
+      <p>The historical analysis sums published county and plan counts by month and delivery system from DHCS’s Certified Eligibles Table 2. The fee-for-service share divides the fee-for-service count by the sum of the two published delivery system counts. The calculation excludes the statewide summary row and leaves suppressed cells unfilled. The resulting counts sum to within 0.04% of the statewide summary each month.</p>
       <p>September 2025 is the latest final month in this release. October 2025 is absent here, though it appears in DHCS’s separate Fast Facts series. For April 2026, Table 2 yields 745,220 fee-for-service enrollees, compared with 742,421 in September 2026 Fast Facts. The difference remains unreconciled. <a href="https://www.dhcs.ca.gov/wp-content/uploads/2026/09/Fast-Facts.pdf#page=16">DHCS September 2026 Fast Facts</a>.</p>
       <ul class="links">
         <li><a href="monthly-enrollment.csv" download>Download monthly CSV</a></li>
