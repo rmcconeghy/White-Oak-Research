@@ -144,3 +144,18 @@
  .analysis-tile,.earlier-grid a{transition:none}
  .analysis-tile:hover,.earlier-grid a:hover{transform:none}
 }
+
+/* Medi-Cal: compact narrative beside a directly labeled, fluid chart. */
+.analysis-tile--wide{height:auto;min-height:0;grid-template-rows:auto auto auto;gap:10px}
+.enrollment-preview{grid-template-columns:minmax(205px, .82fr) minmax(0, 2.65fr);align-items:center;gap:clamp(12px,2vw,26px)}
+.enrollment-stat{display:grid;gap:8px;padding:4px 0 4px 4px;align-content:center}
+.enrollment-eyebrow{margin:0;font-size:11px;font-weight:700;letter-spacing:.7px;text-transform:uppercase;color:var(--muted)}
+.enrollment-number{font:650 clamp(22px,2.6vw,38px)/1.12 var(--chart-font);letter-spacing:-1px;color:var(--green);white-space:nowrap}
+.enrollment-copy{margin:0;font:400 12px/1.45 var(--chart-font);color:var(--muted);max-width:36ch}
+.enrollment-copy strong{color:var(--ink)}
+.enrollment-implication{padding-top:8px;border-top:1px solid var(--chart-grid)}
+.enrollment-assumption{font-size:11px}
+.enrollment-preview picture{height:auto;width:100%}
+.enrollment-preview img{width:100%;height:auto;max-height:none;object-fit:contain}
+@media(max-width:899px){.enrollment-preview{grid-template-columns:1fr;gap:12px}.enrollment-stat{grid-template-columns:1fr 1fr;gap:6px 16px}.enrollment-eyebrow,.enrollment-number{grid-column:1/-1}.enrollment-copy{max-width:none}.enrollment-implication{padding-top:0;border-top:0}.enrollment-assumption{grid-column:1/-1}}
+@media(max-width:650px){.enrollment-stat{display:grid;grid-template-columns:1fr;padding:0}.enrollment-copy{font-size:12px}.enrollment-number{font-size:28px}.enrollment-preview img{max-height:none}}
