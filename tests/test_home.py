@@ -40,7 +40,13 @@ class HomeTests(unittest.TestCase):
         self.assertEqual(result.count('class="analysis-tile'), 5)
         self.assertIn('class="top-analyses"', result)
         self.assertIn('class="analysis-tile analysis-tile--wide" href="./analyses/medi-cal-enrollment/"', result)
-        self.assertLess(result.index('Medi-Cal Enrollment by Delivery System'), result.index('U.S. Healthcare Spending'))
+        titles = ('U.S. Healthcare Spending', 'Primary Care Across New England',
+                  'Dialysis &amp; Public Transit', 'U.S. Healthcare at Scale',
+                  'Medi-Cal’s Fee-for-Service Reversal')
+        positions = [result.index(title) for title in titles]
+        self.assertEqual(positions, sorted(positions))
+        self.assertIn('src="./analyses/medi-cal-enrollment/ffs-scenarios.svg"', result)
+        self.assertLess(positions[-1], result.index('class="home-essays"'))
         self.assertIn('class="tile-chart map-layout primary-visual"', result)
         self.assertNotIn('class="small-analyses"', result)
         self.assertEqual(result.count('class="tile-heading"'), 5)
