@@ -46,6 +46,9 @@ class HomeTests(unittest.TestCase):
         positions = [result.index(title) for title in titles]
         self.assertEqual(positions, sorted(positions))
         self.assertIn('src="./analyses/medi-cal-enrollment/ffs-scenarios.svg"', result)
+        self.assertIn('srcset="./analyses/medi-cal-enrollment/ffs-scenarios-mobile.svg"', result)
+        self.assertIn('class="enrollment-summary"', result)
+        self.assertNotIn('class="enrollment-stat"', result)
         self.assertLess(positions[-1], result.index('class="home-essays"'))
         self.assertIn('class="tile-chart map-layout primary-visual"', result)
         self.assertNotIn('class="small-analyses"', result)
