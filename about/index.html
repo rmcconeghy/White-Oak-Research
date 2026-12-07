@@ -1,1 +1,103 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>About | White Oak Research</title><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="../research.css"></head><body><header><a class="brand" href="../" aria-label="White Oak Research home"><span class="mark branch-mark"><img src="../oak-leaves.png" alt=""/></span><span>White Oak<small>RESEARCH</small></span></a><nav><a class="nav-analyses" href="../#analyses">Analyses</a><a class="nav-writing" href="../writing/">Writing</a><a aria-current="page" class="nav-about" href="../about/">About</a></nav></header><main class="reading"><h1>About White Oak Research</h1><p>I’m Rob McConeghy, a healthcare researcher and analyst based in Rhode Island. White Oak Research is my independent research and writing project. I explore healthcare access, spending, and other questions using public data, drawing on my background in healthcare research, statistics, and analytics.</p><p>I do the research and use AI to help write code, test ideas, and build the figures you see here. I’m responsible for the analytical decisions and for reviewing the results.</p><p>I started coding in R in the 2000s and went on to use Python, SAS, Stata, Ruby, and SQL in healthcare research. AI speeds up the programming. The decisions I spent years learning in statistics and epidemiology still shape every study.</p><p>Take the dialysis map. One bus can stop three times near the same clinic. Counting those stops as three trips would make service look more frequent than it is. I publish my methods so readers can see where decisions like that enter the analysis.</p><section id="contact" class="about-contact"><h2>Get in touch</h2><p>Have a question about a study or a public dataset worth exploring? I’d like to hear from you.</p><div class="links"><a href="mailto:rmcconeghy@gmail.com">Email</a><a href="https://linkedin.com/in/rob-mcconeghy-86894969">LinkedIn</a></div></section></main><footer><a class="footer-brand" href="../">White Oak Research</a><span>Rhode Island, USA</span><a href="mailto:rmcconeghy@gmail.com">Let’s talk ↗</a></footer></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Rob McConeghy, Rhode Island healthcare researcher and analyst specializing in Medicaid, epidemiology, data quality and automation.">
+<title>Rob McConeghy | About White Oak Research</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../research.css">
+<style>
+.about-page{max-width:1080px;padding-block:48px 60px}
+.about-page .profile{padding-bottom:32px;border-bottom:1px solid var(--line)}
+.about-page .profile-kicker{color:var(--muted);font-size:12px;font-weight:600;letter-spacing:1.3px;text-transform:uppercase;margin:0 0 12px}
+.about-page h1{color:var(--green);margin:0 0 6px;font-size:clamp(44px,6vw,66px)}
+.about-page .profile-subtitle{font-size:20px;color:var(--muted);margin:0 0 22px}
+.about-page .profile-lead{font-size:clamp(19px,2.3vw,23px);line-height:1.55;max-width:65ch}
+.about-page .links{margin-top:22px;flex-direction:row;align-items:center}
+.about-page .links a{font-size:14px;min-height:42px}
+.about-page .links .primary-action{background:var(--green);color:white;border-color:var(--green)}
+.about-page .links .primary-action:hover{background:#3b6450}
+.about-page .section-title{font:400 clamp(27px,3.5vw,36px)/1.15 'Libre Caslon Display',Georgia,serif;letter-spacing:-.6px;margin:0 0 18px;color:var(--green)}
+.about-page .about-section{padding-top:32px;margin-top:32px;border-top:1px solid var(--line)}
+.about-page .impact{margin-top:30px}
+.about-page .impact-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.about-page .impact-item{padding:18px 14px;border:1px solid var(--outline);border-radius:10px;background:var(--surface)}
+.about-page .impact-item strong{display:block;font-size:clamp(26px,3.5vw,38px);letter-spacing:-1.5px;line-height:1.1;color:var(--green);margin-bottom:8px}
+.about-page .impact-item span{display:block;font-size:13px;line-height:1.45;color:var(--muted)}
+.about-page .experience{display:grid;gap:0}
+.about-page .role{display:grid;grid-template-columns: minmax(180px,1fr) minmax(0,2.4fr);gap:20px;padding:20px 0;border-bottom:1px solid var(--line)}
+.about-page .role:last-child{border-bottom:0}
+.about-page .role h3,.about-page .expertise h3{font:600 17px/1.4 'DM Sans',Arial,sans-serif;letter-spacing:-.2px;color:var(--green);margin:0 0 5px}
+.about-page .role .org{font-size:14px;color:var(--muted);margin:0}
+.about-page .role .dates{font-size:12px;color:var(--muted);margin:6px 0 0}
+.about-page .role p{margin:0;font-size:16px;line-height:1.65}
+.about-page .expertise{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.about-page .expertise article{background:var(--surface);border:1px solid var(--outline);border-radius:10px;padding:18px}
+.about-page .expertise p{margin:6px 0 0;font-size:15px;color:var(--muted)}
+.about-page .credentials{font-size:16px}
+.about-page .credentials p{margin:10px 0}
+.about-page .textlink{color:var(--green);text-decoration:underline;text-underline-offset:3px}
+.about-page .about-contact{max-width:none;margin-top:32px}
+@media(max-width:720px){.about-page{padding-block:28px 40px}.about-page .impact-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.about-page .role{grid-template-columns:1fr;gap:8px}.about-page .expertise{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><a class="brand" href="../" aria-label="White Oak Research home"><span class="mark branch-mark"><img src="../oak-leaves.png" alt=""/></span><span>White Oak<small>RESEARCH</small></span></a><nav><a class="nav-analyses" href="../#analyses">Analyses</a><a class="nav-writing" href="../writing/">Writing</a><a aria-current="page" class="nav-about" href="../about/">About</a></nav></header>
+<main class="reading about-page" id="main-content">
+<section class="profile" aria-labelledby="profile-title">
+<p class="profile-kicker">Independent healthcare researcher · Rhode Island</p>
+<h1 id="profile-title">Rob McConeghy</h1>
+<p class="profile-subtitle">Healthcare analytics, research &amp; data quality</p>
+<p class="profile-lead">I build analytical tools that help people understand healthcare systems and make better decisions. My background spans Medicaid program operations, clinical data infrastructure, epidemiology and public-data research.</p>
+<p>White Oak Research is my independent research and writing project. I use it to explore questions that matter to patients, providers and policymakers, and to share the data and methods behind the answers.</p>
+<div class="links"><a class="primary-action" href="resume.html">Résumé</a><a href="https://linkedin.com/in/rob-mcconeghy-86894969">LinkedIn ↗</a><a href="https://github.com/rmcconeghy">GitHub ↗</a><a href="mailto:rmcconeghy@gmail.com">Email</a></div>
+</section>
+<section class="impact" aria-labelledby="impact-title">
+<h2 class="section-title" id="impact-title">Selected professional impact</h2>
+<div class="impact-grid">
+<div class="impact-item"><strong>40+</strong><span>recurring Medicaid reports automated</span></div>
+<div class="impact-item"><strong>30 hrs</strong><span>estimated reporting time saved per week</span></div>
+<div class="impact-item"><strong>~1M</strong><span>patients covered by clinical data workflows I maintained</span></div>
+<div class="impact-item"><strong>5M</strong><span>patients in a VA food-insecurity research cohort I assembled</span></div>
+</div>
+</section>
+<section class="about-section" aria-labelledby="experience-title">
+<h2 class="section-title" id="experience-title">Experience &amp; leadership</h2>
+<p>I've served as the sole analyst on teams, helping shape their analytical direction and translating stakeholder questions into definitions, methods, code, quality checks and findings. I enjoy working across technical and operational teams, especially when the problem is not yet well defined.</p>
+<div class="experience">
+<article class="role"><div><h3>Independent Healthcare Researcher</h3><p class="org">White Oak Research</p><p class="dates">2026–present</p></div><p>Public-data studies on primary care, dialysis access, healthcare spending and Medicaid policy, plus essays on AI and healthcare. <a class="textlink" href="../#analyses">Explore the research.</a></p></article>
+<article class="role"><div><h3>Data &amp; Quality Analyst</h3><p class="org">RI EOHHS · Medicaid / Money Follows the Person</p><p class="dates">2023–2026</p></div><p>Integrated claims, electronic visit verification and GIS data for program utilization, quality and cost analysis. Automated more than 40 reports, partnered with stakeholders on analytical requirements, and delivered <a class="textlink" href="../analyses/power-bi/">Power BI tutorials</a> to over 100 attendees at two national CMS/MFP meetings.</p></article>
+<article class="role"><div><h3>Healthcare Data Analyst</h3><p class="org">Rhode Island Quality Institute</p><p class="dates">2021–2023</p></div><p>Maintained production ETL workflows delivering clinical data to Rhode Island clinicians for approximately one million patients. Produced research extracts, OMOP COVID-19 data for N3C, and HEDIS measures.</p></article>
+<article class="role"><div><h3>Emergency Epidemiologist</h3><p class="org">Rhode Island Department of Health</p><p class="dates">2020</p></div><p>Helped digitize COVID-19 case management during the early pandemic response and led a team of approximately five contact tracers.</p></article>
+<article class="role"><div><h3>Health Science Specialist</h3><p class="org">VA Medical Center · Center of Innovation</p><p class="dates">2018–2020</p></div><p>Built a five-million-patient, 200-variable cohort to study food insecurity and modeled outcomes with multivariable regression. Authored an award-winning <a class="textlink" href="../analyses/delirium/">research project on hospital delirium</a> using a frailty index.</p></article>
+</div>
+</section>
+<section class="about-section" aria-labelledby="expertise-title">
+<h2 class="section-title" id="expertise-title">What I bring to a team</h2>
+<div class="expertise">
+<article><h3>Medicaid &amp; public health</h3><p>Claims, HCBS, EVV, program integrity, provider analysis and population health.</p></article>
+<article><h3>Data engineering &amp; quality</h3><p>SQL Server, Oracle, ETL, relational modeling, automation and validation.</p></article>
+<article><h3>Research &amp; statistics</h3><p>Epidemiology, comparative effectiveness, regression, R, Python and Stata.</p></article>
+<article><h3>Visualization &amp; AI-assisted development</h3><p>Power BI, reproducible charts, Git, Codex and Claude Code; human review of analytical decisions and outputs.</p></article>
+</div>
+</section>
+<section class="about-section" aria-labelledby="approach-title">
+<h2 class="section-title" id="approach-title">How I work</h2>
+<p>I started coding in R in the 2000s and went on to use Python, SAS, Stata, Ruby and SQL in healthcare research. Today I use AI to accelerate programming and explore ideas, while retaining responsibility for the analytical decisions and reviewing the results.</p>
+<p>Take the <a class="textlink" href="../analyses/dialysis-transit/">dialysis map</a>. One bus can stop three times near the same clinic. Counting those stops as three trips would make service look more frequent than it is. I publish my methods so readers can see where decisions like that enter the analysis.</p>
+<div class="credentials"><p><strong>MS, Pharmacoepidemiology &amp; Pharmacoeconomics</strong> · University of Rhode Island</p><p><strong>BA, Biological Sciences &amp; Music</strong> · University of Chicago</p></div>
+</section>
+<section class="about-section" aria-labelledby="personal-title">
+<h2 class="section-title" id="personal-title">Beyond the data</h2>
+<p>I'm a husband, father, Eagle Scout and musician. I play piano, enjoy history and science, and spend time outdoors and in the workshop. I've also held leadership roles in several extracurricular organizations. I value curiosity, service and the satisfaction of making something useful.</p>
+</section>
+<section id="contact" class="about-contact" aria-labelledby="contact-title">
+<h2 class="section-title" id="contact-title">Let's connect</h2>
+<p>I'm interested in opportunities to improve healthcare through analytics, research and technology. If you're working on similar problems, have a question about a study or know of a public dataset worth exploring, I'd welcome a conversation.</p>
+<div class="links"><a class="primary-action" href="mailto:rmcconeghy@gmail.com">Email me</a><a href="https://linkedin.com/in/rob-mcconeghy-86894969">LinkedIn ↗</a><a href="https://github.com/rmcconeghy">GitHub ↗</a><a href="resume.html">View résumé</a></div>
+</section>
+</main>
+<footer><a class="footer-brand" href="../">White Oak Research</a><span>Rhode Island, USA</span><a href="mailto:rmcconeghy@gmail.com">Let’s talk ↗</a></footer>
+</body>
+</html>
