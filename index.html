@@ -8,7 +8,7 @@
   <title>Making Sense of the Data | White Oak Research</title>
   <link rel="stylesheet" href="./style.css">
   <link rel="stylesheet" href="./research.css">
-  <link rel="stylesheet" href="./home.css?v=ed3b16a561a8">
+  <link rel="stylesheet" href="./home.css?v=de85baf49c98">
   <script type="module" src="./home-charts.js"></script>
 </head>
 <body>
@@ -84,16 +84,22 @@
       <a class="analysis-tile analysis-tile--wide" href="./analyses/medi-cal-enrollment/">
         <div class="tile-heading">
           <h2>Medi-Cal’s Fee-for-Service Reversal</h2><span class="tile-arrow" aria-hidden="true"></span>
-          <p>A January 2027 policy shift and enrollment scenarios through 2030</p>
+          <p>January 2027 policy transition · FFS enrollment scenarios through 2030</p>
         </div>
         <div class="tile-chart enrollment-preview">
           <div class="enrollment-stat">
-            <strong class="big-stat">2M</strong>
-            <span class="stat-label">members expected to move to fee-for-service in January 2027</span>
+            <p class="enrollment-eyebrow">A policy-driven shift</p>
+            <strong class="enrollment-number">708k → 2.71M</strong>
+            <p class="enrollment-copy">September 2025 final count vs. illustrative January 2027 count after roughly 2 million members transfer from managed care.</p>
+            <p class="enrollment-copy enrollment-implication"><strong>Why it matters:</strong> a much larger FFS system must sustain provider access and continuity of care.</p>
+            <p class="enrollment-copy enrollment-assumption"><strong>Scenarios:</strong> 5%, 15% or 25% annual net exits from the transferred cohort; other FFS enrollment held constant.</p>
           </div>
-          <picture><img src="./analyses/medi-cal-enrollment/ffs-scenarios.svg" alt="Illustrative FFS enrollment scenarios increase sharply in January 2027 and diverge through 2030."></picture>
+          <picture>
+            <source media="(max-width:650px)" srcset="./analyses/medi-cal-enrollment/ffs-scenarios-mobile.svg">
+            <img src="./analyses/medi-cal-enrollment/ffs-scenarios.svg" alt="Final FFS counts fall to 708,180 in September 2025; an illustrative January 2027 jump to 2.71 million is followed by three scenarios ending at 2.42, 1.94 or 1.55 million in 2030.">
+          </picture>
         </div>
-        <div class="tile-caption">Source: California DHCS · 2027–2030 illustrative scenarios, not forecasts</div>
+        <div class="tile-caption">California DHCS Certified Eligibles · illustrative scenarios, not forecasts; baseline is Sep 2025 final data.</div>
       </a>
     </section>
     <section class="home-essays" aria-label="Recent writing">
