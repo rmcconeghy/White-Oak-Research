@@ -33,7 +33,7 @@
   --chart-font:'DM Sans',Arial,sans-serif;
 }
 .top-analyses{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:stretch}
-.analysis-tile{display:grid;grid-template-rows:minmax(62px,auto) minmax(0,1fr) auto;gap:8px;min-width:0;height:clamp(320px,30vw,420px);padding:16px;border:1px solid var(--outline);background:var(--surface);border-radius:11px;transition:border-color .18s,box-shadow .18s,transform .18s}
+.analysis-tile{display:grid;grid-template-rows:minmax(62px,auto) minmax(0,1fr) auto;gap:8px;min-width:0;height:clamp(320px,30vw,420px);padding:16px;border:1px solid #cfd8ca;background:#fffefa;border-radius:11px;transition:border-color .18s,box-shadow .18s,transform .18s}
 .analysis-tile:hover,.earlier-grid a:hover{border-color:#8ba38e;box-shadow:0 10px 28px #244f3d15;transform:translateY(-2px)}
 .tile-heading{display:grid;grid-template-columns:minmax(0,1fr) auto;align-content:start;align-items:center;gap:3px 12px}
 .homepage .tile-heading h2{font:400 clamp(24px,2.1vw,31px)/1.12 'Libre Caslon Display',Georgia,serif;letter-spacing:-.45px;color:var(--green)}
@@ -76,7 +76,7 @@
 .public-axis{font-size:11px;color:var(--muted);margin-top:-9px}
 .public-axis>div{display:flex;justify-content:space-between;gap:2px}
 .home-essays{margin-top:30px;border-top:1px solid var(--line);padding-top:22px}
-.essay-panel{min-width:0;border:1px solid var(--outline);border-radius:11px;background:var(--surface);overflow:hidden}
+.essay-panel{min-width:0;border:1px solid #cfd8ca;border-radius:11px;background:#fffefa;overflow:hidden}
 .essay-panel-head{padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:15px;border-bottom:1px solid #e3e9df}
 .homepage .essay-panel-head h2{font:400 25px/1.2 'Libre Caslon Display',Georgia,serif;letter-spacing:-.3px;margin:0}
 .essay-panel-head a{font-size:12px;font-weight:700;color:var(--green);white-space:nowrap}
@@ -92,7 +92,7 @@
 .earlier-head{margin-bottom:18px}
 .homepage .earlier-head h2{font:400 28px/1.17 'Libre Caslon Display',Georgia,serif;letter-spacing:-.5px}
 .earlier-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.earlier-grid a{border:1px solid var(--outline);border-radius:10px;background:var(--surface);padding:20px;transition:border-color .18s,box-shadow .18s,transform .18s}
+.earlier-grid a{border:1px solid #d4ded2;border-radius:10px;background:#fffefa;padding:20px;transition:border-color .18s,box-shadow .18s,transform .18s}
 .earlier-grid a>span{display:block;color:#6b816e;font-weight:700;font-size:10px;letter-spacing:1px;margin-bottom:9px}
 .homepage .earlier-grid h3{font:500 18px/1.3 'DM Sans',sans-serif;letter-spacing:-.4px;margin:0 0 10px}
 .earlier-grid p{font-size:13px;line-height:1.55;color:#677568;margin:0}
@@ -102,7 +102,7 @@
 .essay-panel{border:0;background:transparent;border-radius:0;overflow:visible}
 .essay-panel-head{padding:0 0 14px;border:0}
 .writing-previews{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px}
-.essay-preview,.essay-preview:last-child{padding:16px;border:1px solid var(--outline);border-radius:10px;background:var(--surface)}
+.essay-preview,.essay-preview:last-child{padding:16px;border:1px solid #d4ded2;border-radius:10px;background:#fffefa}
 .essay-preview--latest{background:#eaf0e6}
 @media(max-width:1200px){
  .home-header{grid-template-columns:minmax(180px,1fr) auto minmax(200px,1fr);gap:14px}
@@ -161,7 +161,7 @@
 @media(max-width:650px){.enrollment-stat{display:grid;grid-template-columns:1fr;padding:0}.enrollment-copy{font-size:12px}.enrollment-number{font-size:28px}.enrollment-preview img{max-height:none}}
 
 /* Clear, consistent actions and higher-information chart previews. */
-.tile-action{display:inline-flex;align-items:center;gap:5px;justify-self:end;align-self:start;white-space:nowrap;color:var(--green);font:600 11px/1.3 var(--chart-font);border:1px solid var(--outline);border-radius:5px;padding:5px 8px}
+.tile-action{display:inline-flex;align-items:center;gap:5px;justify-self:end;align-self:start;white-space:nowrap;color:var(--green);font:600 11px/1.3 var(--chart-font);border:1px solid #cfd8ca;border-radius:5px;padding:5px 8px}
 .tile-action span{font-size:15px;line-height:1}
 .analysis-tile:hover .tile-action,.analysis-tile:focus-visible .tile-action{background:#e8efe7;border-color:#92ab97}
 .map-layout{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(10px,1.3vw,20px);align-items:stretch}
