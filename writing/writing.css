@@ -34,6 +34,6 @@
 .writing-index .featured-essay + .featured-essay { margin-top:72px;padding-top:48px;border-top:1px solid var(--line); }
 
 /* Editorial byline and transparent authorship note. */
-.writing-index .writing-note{margin:-10px 0 38px;padding-bottom:20px;border-bottom:1px solid var(--line);color:var(--muted);font-size:14px;line-height:1.6;max-width:65ch}
+.writing-index .writing-note{margin:0 0 24px;padding:0;color:var(--muted);font-size:14px;line-height:1.5}.writing-index .writing-note strong{font-weight:600;color:var(--green)}
 .essay-byline{font-weight:600;color:var(--green)}
 @media(max-width:520px){.essay-byline{display:block;margin-bottom:4px}.essay-meta-separator{display:none}}

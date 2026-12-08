@@ -124,7 +124,7 @@ def build(root):
         + '<h2 id="previous-writing">Earlier writing</h2>'
         + '<ol>' + '\n'.join(archive) + '</ol></section>'
     ) if archive else ''
-    main = ('<main class="reading writing-index">\n<p class="writing-label">Writing</p>\n<p class="writing-note">Original hand-written essays.</p>\n'
+    main = ('<main class="reading writing-index">\n<p class="writing-note"><strong>Writing:</strong> original hand-written essays.</p>\n'
             + '\n'.join(featured) + '\n' + previous + '\n</main>')
     template = (root / 'scripts/templates/writing.html').read_text(encoding='utf-8')
     if template.count('{{WRITING_MAIN}}') != 1:
