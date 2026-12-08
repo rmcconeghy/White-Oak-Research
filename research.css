@@ -1,5 +1,5 @@
 /* Material-inspired outlined surfaces and a 4px spacing scale. */
-:root{--space:clamp(16px,3vw,32px);--outline:#c8d2c8;--surface:#fffefa;--radius:12px}
+:root{--space:clamp(16px,3vw,32px);--radius:12px}
 header,footer{width:min(1080px,100%);padding:20px var(--space);margin-inline:auto}
 nav a[aria-current=page]{background:var(--green);color:white}
 .reading,.study,.catalog{margin:auto;padding:var(--space);width:min(1080px,100%)}
