@@ -61,7 +61,11 @@ class HomeTests(unittest.TestCase):
         self.assertIn('Dialysis &amp; Public Transit', result)
         self.assertEqual(result.count('class="public-row"'), 5)
         self.assertNotIn('[TODO:', result)
-        self.assertIn('href="./about/resume.html">Résumé</a>', result)
+        import re
+        nav = re.search(r'<nav\b[^>]*>(.*?)</nav>', result, re.S).group(1)
+        self.assertEqual(re.findall(r'class="nav-([^"]+)"', nav), ['analyses', 'writing', 'about', 'contact'])
+        self.assertEqual(nav.count('<a '), 4)
+        self.assertNotIn('resume.html', nav)
         self.assertNotIn('class="tile-footer"', result)
         self.assertNotIn('spending-four-panel.svg', result)
         self.assertRegex(result, r'href="\./home\.css\?v=[0-9a-f]{12}"')
