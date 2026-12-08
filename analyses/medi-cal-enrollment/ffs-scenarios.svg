@@ -1,32 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 310" role="img" aria-labelledby="title desc" font-family="system-ui, sans-serif" font-size="15" fill="#435c4f">
-<title id="title">Medi-Cal fee-for-service enrollment, 2020–2030</title><desc id="desc">Final monthly counts to September 2025, followed by a hypothetical two-million-member transfer in January 2027 and three annual net-exit scenarios. The 2030 totals are 2.42 million for 5 percent annual exits, 1.94 million for 15 percent, and 1.55 million for 25 percent. A flat 708,180 reference is not a forecast.</desc>
-<text x="50" y="18" font-weight="650" fill="#20382d" font-size="16">FFS enrollment (members)</text>
-<rect x="600.1999999999999" y="47" width="235.80000000000007" height="223" fill="#edf2ef"/>
-<line x1="50" x2="836" y1="270" y2="270" stroke="#d7e0d9"/><text x="42" y="274" text-anchor="end">0</text>
-<line x1="50" x2="836" y1="195.66666666666669" y2="195.66666666666669" stroke="#d7e0d9"/><text x="42" y="199.66666666666669" text-anchor="end">1M</text>
-<line x1="50" x2="836" y1="121.33333333333334" y2="121.33333333333334" stroke="#d7e0d9"/><text x="42" y="125.33333333333334" text-anchor="end">2M</text>
-<line x1="50" x2="836" y1="47" y2="47" stroke="#d7e0d9"/><text x="42" y="51" text-anchor="end">3M</text>
-<text x="50" y="290" text-anchor="middle">2020</text>
-<text x="207.20000000000002" y="290" text-anchor="middle">2022</text>
-<text x="364.40000000000003" y="290" text-anchor="middle">2024</text>
-<text x="600.1999999999999" y="290" text-anchor="middle">2027</text>
-<text x="836" y="290" text-anchor="middle">2030</text>
-<text x="56" y="39" font-size="13" font-weight="650">FINAL OBSERVATIONS</text>
-<text x="606.1999999999999" y="39" font-size="13" font-weight="650">ILLUSTRATIVE SCENARIOS</text>
-<polyline points="50.00,98.35 56.55,101.62 63.10,103.71 69.65,103.56 76.20,103.51 82.75,104.43 89.30,103.49 95.85,104.42 102.40,104.40 108.95,104.40 115.50,105.32 122.05,101.01 128.60,97.92 135.15,99.14 141.70,96.64 148.25,95.85 154.80,97.24 161.35,96.58 167.90,95.63 174.45,93.43 181.00,91.92 187.55,91.13 194.10,88.02 200.65,85.66 207.20,93.85 213.75,93.87 220.30,94.32 226.85,94.43 233.40,98.18 239.95,99.30 246.50,109.02 253.05,106.84 259.60,105.38 266.15,104.38 272.70,104.75 279.25,101.12 285.80,101.67 292.35,128.02 298.90,126.43 305.45,128.39 312.00,128.23 318.55,160.48 325.10,161.39 331.65,158.25 338.20,158.84 344.75,158.58 351.30,155.78 357.85,152.33 364.40,165.02 370.95,192.32 377.50,195.64 384.05,198.17 390.60,198.80 397.15,201.48 403.70,200.77 410.25,199.00 416.80,200.19 423.35,199.32 429.90,201.58 436.45,206.14 443.00,202.76 449.55,206.65 456.10,207.71 462.65,208.17 469.20,210.97 475.75,214.29 482.30,216.13 488.85,216.43 495.40,217.36" fill="none" stroke="#20382d" stroke-width="2.6" stroke-linejoin="round"/>
-<circle cx="495.40000000000595" cy="217.35862" r="4" fill="#20382d"/>
-<text x="488.40000000000595" y="207.35862" text-anchor="end" font-weight="650" fill="#20382d">708k</text>
-<line x1="495.40000000000595" y1="217.35862" x2="836" y2="217.35862" stroke="#77847e" stroke-width="1.6" stroke-dasharray="5 5"/>
-<line x1="600.1999999999999" y1="47" x2="600.1999999999999" y2="270" stroke="#77847e" stroke-dasharray="3 4"/>
-<line x1="600.1999999999999" y1="217.35862" x2="600.1999999999999" y2="68.69195333333334" stroke="#186a55" stroke-width="2.5" stroke-dasharray="5 4"/>
-<polygon points="600.1999999999999,68.69195333333334 678.8000000000001,76.12528666666665 757.4,83.18695333333335 836,89.89553666666666 836,154.63986999999997 757.4,133.73362 678.8000000000001,105.85862 600.1999999999999,68.69195333333334" fill="#c8e1d5" opacity=".65"/>
-<polyline points="600.1999999999999,68.69195333333334 678.8000000000001,76.12528666666665 757.4,83.18695333333335 836,89.89553666666666" fill="none" stroke="#186a55" stroke-width="3" stroke-dasharray="10 4" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="600.1999999999999,68.69195333333334 678.8000000000001,90.99195333333333 757.4,109.94695333333334 836,126.05870333333331" fill="none" stroke="#346ca0" stroke-width="3" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="600.1999999999999,68.69195333333334 678.8000000000001,105.85862 757.4,133.73362 836,154.63986999999997" fill="none" stroke="#a36025" stroke-width="3" stroke-dasharray="2 4" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="600.1999999999999" cy="68.69195333333334" r="4.5" fill="#186a55"/>
-<text x="607.1999999999999" y="60.691953333333345" font-weight="700" fill="#20382d">2.71M</text>
-<text x="845" y="87.89553666666666" font-weight="700" fill="#186a55">2.42M · 5%/yr</text><text x="845" y="105.89553666666666" font-size="13" fill="#435c4f">Slow cohort decline</text>
-<text x="845" y="124.05870333333331" font-weight="700" fill="#346ca0">1.94M · 15%/yr</text><text x="845" y="142.0587033333333" font-size="13" fill="#435c4f">Moderate decline</text>
-<text x="845" y="152.63986999999997" font-weight="700" fill="#a36025">1.55M · 25%/yr</text><text x="845" y="170.63986999999997" font-size="13" fill="#435c4f">Rapid cohort decline</text>
-<text x="845" y="221.35862" font-size="14" fill="#66746b">Flat reference</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 330" role="img" aria-labelledby="title desc" font-family="system-ui, sans-serif" font-size="15" fill="#435c4f">
+<title id="title">Medi-Cal fee-for-service enrollment: observed decline and 2027 policy transition</title>
+<desc id="desc">Final observations decline to 708,180 in September 2025. Preliminary data resume in November 2025 and run through October 2026; October 2025 is missing. The model holds the final September 2025 reference constant, adds approximately two million members in January 2027, then illustrates annual cohort exits of 5, 15 and 25 percent. The modeled 2030 results are 2.42, 1.94 and 1.55 million. Preliminary data do not determine the model baseline.</desc>
+<text x="55.00" y="18.00" font-weight="650" fill="#20382d" font-size="16">Fee-for-service enrollment (members)</text>
+<line x1="55" y1="35" x2="78" y2="35" stroke="#20382d" stroke-width="2.5"/><text x="84.00" y="39.00" font-size="14">Final counts</text>
+<line x1="190" y1="35" x2="213" y2="35" stroke="#72877f" stroke-width="2.3" stroke-dasharray="3 3"/><text x="219.00" y="39.00" font-size="14">Preliminary</text>
+<rect x="587" y="63" width="228" height="232" fill="#edf2ef"/>
+<line x1="55" x2="815" y1="295" y2="295" stroke="#d7e0d9"/><text x="48.00" y="299.00" text-anchor="end">0</text>
+<line x1="55" x2="815" y1="217.66666666666669" y2="217.66666666666669" stroke="#d7e0d9"/><text x="48.00" y="221.67" text-anchor="end">1M</text>
+<line x1="55" x2="815" y1="140.33333333333334" y2="140.33333333333334" stroke="#d7e0d9"/><text x="48.00" y="144.33" text-anchor="end">2M</text>
+<line x1="55" x2="815" y1="63" y2="63" stroke="#d7e0d9"/><text x="48.00" y="67.00" text-anchor="end">3M</text>
+<text x="55.00" y="315.00" text-anchor="middle">2020</text>
+<text x="207.00" y="315.00" text-anchor="middle">2022</text>
+<text x="359.00" y="315.00" text-anchor="middle">2024</text>
+<text x="511.00" y="315.00" text-anchor="middle">2026</text>
+<text x="587.00" y="315.00" text-anchor="middle">2027</text>
+<text x="815.00" y="315.00" text-anchor="middle">2030</text>
+<text x="58.00" y="54.00" font-size="13" font-weight="650">OBSERVED</text>
+<text x="592.00" y="54.00" font-size="13" font-weight="650">ILLUSTRATIVE SCENARIOS</text>
+<line x1="485.66666666667237" y1="240.23408" x2="815" y2="240.23408" stroke="#89948b" stroke-width="1.5" stroke-dasharray="5 5"/>
+<polyline points="55.00,116.42 61.33,119.83 67.67,122.00 74.00,121.85 80.33,121.79 86.67,122.75 93.00,121.77 99.33,122.74 105.67,122.71 112.00,122.72 118.33,123.68 124.67,119.19 131.00,115.98 137.33,117.25 143.67,114.64 150.00,113.82 156.33,115.26 162.67,114.58 169.00,113.59 175.33,111.30 181.67,109.73 188.00,108.91 194.33,105.68 200.67,103.22 207.00,111.74 213.33,111.76 219.67,112.23 226.00,112.34 232.33,116.24 238.67,117.41 245.00,127.52 251.33,125.26 257.67,123.74 264.00,122.70 270.33,123.08 276.67,119.31 283.00,119.88 289.33,147.29 295.67,145.64 302.00,147.68 308.33,147.51 314.67,181.06 321.00,182.00 327.33,178.74 333.67,179.35 340.00,179.08 346.33,176.17 352.67,172.58 359.00,185.78 365.33,214.18 371.67,217.64 378.00,220.27 384.33,220.93 390.67,223.72 397.00,222.98 403.33,221.13 409.67,222.38 416.00,221.47 422.33,223.81 428.67,228.56 435.00,225.04 441.33,229.10 447.67,230.19 454.00,230.68 460.33,233.58 466.67,237.04 473.00,238.95 479.33,239.27 485.67,240.23" fill="none" stroke="#20382d" stroke-width="2.7" stroke-linejoin="round"/>
+<polyline points="498.33,242.52 504.67,241.02 511.00,236.41 517.33,238.98 523.67,238.32 530.00,237.37 536.33,238.66 542.67,239.75 549.00,238.04 555.33,239.29 561.67,245.01 568.00,262.30" fill="none" stroke="#72877f" stroke-width="2.5" stroke-dasharray="3 3" stroke-linejoin="round"/>
+<circle cx="485.66666666667237" cy="240.23408" r="3.8" fill="#20382d"/>
+<text x="479.67" y="230.23" text-anchor="end" font-weight="650" fill="#20382d">708k</text>
+<circle cx="568" cy="262.30300266666666" r="3.2" fill="#72877f"/>
+<line x1="587" y1="63" x2="587" y2="295" stroke="#829088" stroke-dasharray="3 4"/>
+<line x1="587" y1="240.23408" x2="587" y2="89.56741333333332" stroke="#186a55" stroke-width="2.6" stroke-dasharray="5 3"/>
+<path d="M 583 94.56741333333332 L 587 88.56741333333332 L 591 94.56741333333332" stroke="#186a55" fill="none" stroke-width="1.8"/>
+<text x="579.00" y="156.90" text-anchor="end" font-weight="650" fill="#186a55">~2M transfer</text>
+<text x="579.00" y="175.90" text-anchor="end" font-size="14">Jan 2027</text>
+<polygon points="587,85.56741333333332 663,93.30074666666667 739,100.64741333333333 815,107.62674666666666 815,174.98408 739,153.23407999999998 663,124.23407999999998 587,85.56741333333332" fill="#c8e1d5" opacity=".65"/>
+<polyline points="587,85.56741333333332 663,93.30074666666667 739,100.64741333333333 815,107.62674666666666" fill="none" stroke="#186a55" stroke-width="3" stroke-dasharray="10 4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="587,85.56741333333332 663,108.76741333333334 739,128.48741333333334 815,145.24941333333334" fill="none" stroke="#346ca0" stroke-width="3" stroke-dasharray="6 4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="587,85.56741333333332 663,124.23407999999998 739,153.23407999999998 815,174.98408" fill="none" stroke="#a36025" stroke-width="3" stroke-dasharray="2 4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="587" cy="85.56741333333332" r="4.5" fill="#186a55"/>
+<text x="593.00" y="77.57" font-weight="700" fill="#20382d">2.71M</text>
+<text x="822.00" y="111.63" font-weight="700" fill="#186a55" font-size="15">2.42M · 5% annual exits</text>
+<text x="822.00" y="149.25" font-weight="700" fill="#346ca0" font-size="15">1.94M · 15% annual exits</text>
+<text x="822.00" y="178.98" font-weight="700" fill="#a36025" font-size="15">1.55M · 25% annual exits</text>
+<text x="822.00" y="244.23" font-size="14" fill="#66746b">708k fixed reference</text>
 </svg>

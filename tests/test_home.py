@@ -25,7 +25,7 @@ class HomeTests(unittest.TestCase):
         folder.mkdir()
         content = (self.original.replace('2026-11-14', f'2026-11-{day:02d}')
                    .replace('November 14, 2026', f'November {day}, 2026')
-                   .replace('0. Why Write?', title))
+                   .replace('Why Write?', title))
         (folder / "index.html").write_text(content, encoding="utf-8")
 
     def test_generate_homepage_and_preserve_original(self):
@@ -45,21 +45,25 @@ class HomeTests(unittest.TestCase):
                   'Medi-Cal’s Fee-for-Service Reversal')
         positions = [result.index(title) for title in titles]
         self.assertEqual(positions, sorted(positions))
-        self.assertIn('src="./analyses/medi-cal-enrollment/ffs-scenarios.svg"', result)
+        self.assertIn('src="./analyses/medi-cal-enrollment/ffs-scenarios.svg?v=20261207b"', result)
         self.assertLess(positions[-1], result.index('class="home-essays"'))
         self.assertIn('class="tile-chart map-layout primary-visual"', result)
         self.assertNotIn('class="small-analyses"', result)
         self.assertEqual(result.count('class="tile-heading"'), 5)
+        self.assertEqual(result.count('class="tile-action"'), 5)
+        self.assertIn('2 of 16', result)
+        self.assertIn('3.54 km', result)
+        self.assertIn('50.5', result)
         self.assertEqual(result.count('class="tile-caption"'), 5)
         self.assertEqual(result.count('class="tile-chart'), 5)
         self.assertLess(result.index('class="home-essays"'), result.index('class="home-earlier"'))
         self.assertLess(result.index('U.S. Healthcare at Scale'), result.index('class="home-essays"'))
         self.assertIn('Dialysis &amp; Public Transit', result)
-        self.assertIn('Major payers in 2024 · spending in billions of dollars', result)
+        self.assertIn('Major payers in 2024 · spending in trillions of dollars', result)
         self.assertEqual(result.count('class="public-row"'), 5)
-        for label in ('$1,645bn', '$1,118bn', '$932bn', '$557bn', '$118bn'):
+        for label in ('$1.64T', '$1.12T', '$0.932T', '$0.557T', '$0.118T'):
             self.assertIn(label, result)
-        self.assertIn('private health insurance 1,645, Medicare 1,118, Medicaid 932, out-of-pocket 557, and VA healthcare 118', result)
+        self.assertIn('private health insurance 1.64, Medicare 1.12, Medicaid 0.932, out-of-pocket 0.557, and VA healthcare 0.118', result)
         self.assertNotIn('class="tile-footer"', result)
         self.assertNotIn('spending-four-panel.svg', result)
         self.assertRegex(result, r'href="\./home\.css\?v=[0-9a-f]{12}"')
