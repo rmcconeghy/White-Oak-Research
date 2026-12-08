@@ -33,13 +33,13 @@ class WritingTests(unittest.TestCase):
     def test_new_essay_promotes_and_removal_restores(self):
         original_index = writing.build(self.root)
         # Reuse the existing text as a temporary fixture, never publish new prose.
-        fixture = self.original.replace('2026-11-14', '2026-11-15').replace('November 14, 2026', 'November 15, 2026').replace('0. Why Write?', 'Temporary verification fixture')
+        fixture = self.original.replace('2026-11-14', '2026-11-15').replace('November 14, 2026', 'November 15, 2026').replace('Why Write?', 'Temporary verification fixture')
         directory = self.root / 'writing/temporary-test'
         directory.mkdir()
         (directory / 'index.html').write_text(fixture)
         output = writing.build(self.root)
         self.assertIn('<h1>Temporary verification fixture</h1>', output)
-        self.assertIn('<h1>0. Why Write?</h1>', output)
+        self.assertIn('<h1>Why Write?</h1>', output)
         self.assertIn('href="./why-write/"', output)
         self.assertNotIn('<h2 id="previous-writing">Earlier writing</h2>', output)
         shutil.rmtree(directory)
@@ -52,15 +52,15 @@ class WritingTests(unittest.TestCase):
             fixture = (self.original
                        .replace('2026-11-14', d)
                        .replace('November 14, 2026', 'November ' + str(14 + n) + ', 2026')
-                       .replace('0. Why Write?', f'Test essay {n}'))
+                       .replace('Why Write?', f'Test essay {n}'))
             (directory / 'index.html').write_text(fixture)
         output = writing.build(self.root)
         self.assertEqual(output.count('<section class="featured-essay">'), 3)
         self.assertIn('<h1>Test essay 3</h1>', output)
         self.assertIn('<h1>Test essay 2</h1>', output)
         self.assertIn('<h1>Test essay 1</h1>', output)
-        self.assertNotIn('<h1>0. Why Write?</h1>', output)
-        self.assertIn('<li><a href="./why-write/">0. Why Write?</a>', output)
+        self.assertNotIn('<h1>Why Write?</h1>', output)
+        self.assertIn('<li><a href="./why-write/">Why Write?</a>', output)
         self.assertLess(output.index('<h1>Test essay 3</h1>'), output.index('<h1>Test essay 2</h1>'))
         self.assertLess(output.index('<h1>Test essay 2</h1>'), output.index('<h1>Test essay 1</h1>'))
 
