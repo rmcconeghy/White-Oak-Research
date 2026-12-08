@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Generate compact homepage links from the same canonical essays as Writing."""
 from datetime import date
-from html import escape
+from html import escape, unescape
+import re
 import hashlib
 from pathlib import Path
 import argparse
@@ -21,24 +22,36 @@ def build(root):
         published = date.fromisoformat(parsed.attrs.get("data-published", ""))
         if published.isoformat() not in parsed.times:
             raise ValueError(f"{path}: publication date and visible time differ")
-        essays.append((published, path.parent.name, parsed.titles[0]))
+        # Explicit summaries for current essays, based on their introductions.
+        # Future essays use a short excerpt of their first non-metadata paragraph.
+        summaries = {
+            "prior-authorizations-and-ai": "Can AI be used in the workflow for prior authorizations in U.S. healthcare?",
+            "ai-for-data-analytics": "A look at Plotly’s data analysis benchmarks for GPT 6.2.",
+            "llms-medical-diagnoses": "Two perspectives on whether humans diagnose illnesses better with LLMs.",
+            "why-write": "Reflections on creating human-written work amid the growing abundance of AI-generated content.",
+        }
+        article = parsed.source[parsed.start:parsed.end]
+        paragraphs = re.findall(r'<p\b([^>]*)>(.*?)</p>', article, re.S)
+        first = next((unescape(re.sub(r'<[^>]+>', '', body)).strip()
+                      for attrs, body in paragraphs if 'essay-meta' not in attrs), '')
+        first = ' '.join(first.split())
+        excerpt = first if len(first) <= 150 else first[:150].rsplit(' ', 1)[0] + '…'
+        summary = summaries.get(path.parent.name, excerpt)
+        essays.append((published, path.parent.name, parsed.titles[0], summary))
     if not essays:
         raise ValueError("No published essays found")
     essays.sort(key=lambda item: (item[0], item[1]), reverse=True)
 
     previews = []
-    for i, (published, slug, title) in enumerate(essays[:4]):
-        latest = i == 0
-        css = "essay-preview essay-preview--latest" if latest else "essay-preview"
+    for published, slug, title, summary in essays[:4]:
         href = f"./writing/{escape(slug, quote=True)}/"
         date_label = f"{published:%B} {published.day}, {published.year}"
         previews.append(
-            f'<article class="{css}">\n'
+            f'<article class="essay-preview">\n'
             f'  <time datetime="{published.isoformat()}">{date_label}</time>\n'
             f'  <h3><a href="{href}">{escape(title)}</a></h3>\n'
-            + (f'  <a class="card-action" href="{href}">Read essay <span aria-hidden="true">↗</span></a>\n'
-               if latest else "")
-            + '</article>'
+            f'  <p class="essay-summary">{escape(summary)}</p>\n'
+            '</article>'
         )
     template = (root / "scripts/templates/home.html").read_text(encoding="utf-8")
     if template.count("{{ESSAY_PREVIEWS}}") != 1 or template.count("{{HOME_CSS_VERSION}}") != 1:
