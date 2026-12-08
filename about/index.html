@@ -50,16 +50,26 @@
 .about-page .textlink{color:var(--green);text-decoration:underline;text-underline-offset:3px}
 .about-page .about-contact{max-width:none;margin-top:32px}
 @media(max-width:720px){.about-page{padding-block:28px 40px}.about-page .impact-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.about-page .role{grid-template-columns:1fr;gap:8px}.about-page .expertise{grid-template-columns:1fr}}
-.about-page .photo-placeholder{padding:16px;border:1px dashed var(--outline);border-radius:10px;color:var(--muted)}
+.about-page .profile,.about-page #work-section{display:flow-root}
+.about-page .profile-photo,.about-page .work-photo{float:right;width:clamp(150px,23%,220px);margin:0 0 18px 24px}
+.about-page .profile-photo img,.about-page .work-photo img,.about-page .personal-photos img{display:block;width:100%;height:auto;border-radius:10px}
+.about-page .profile-photo img{aspect-ratio:1;object-fit:cover}
+.about-page .work-photo img{aspect-ratio:3/4;object-fit:cover;object-position:50% 24%}
+.about-page .work-photo figcaption,.about-page .personal-photos figcaption{font-size:12px;color:var(--muted);margin-top:8px;line-height:1.4}
+.about-page .personal-photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}
+.about-page .personal-photos figure{margin:0}
+.about-page .personal-photos img{aspect-ratio:4/3;object-fit:cover}
+.about-page .personal-photos figure:first-child img{object-position:50% 62%}
+@media(max-width:650px){.about-page .profile-photo,.about-page .work-photo{float:none;width:min(100%,240px);margin:0 auto 20px}.about-page .personal-photos{grid-template-columns:1fr;gap:20px}.about-page .personal-photos img{aspect-ratio:4/3}}
 </style>
 </head>
 <body>
 <header><a class="brand" href="../" aria-label="White Oak Research home"><span class="mark branch-mark"><img src="../oak-leaves.png" alt=""/></span><span>White Oak<small>RESEARCH</small></span></a><nav><a class="nav-analyses" href="../#analyses">Analyses</a><a class="nav-writing" href="../writing/">Writing</a><a aria-current="page" class="nav-about" href="../about/">About</a><a class="nav-contact" href="../contact/">Contact</a></nav></header>
 <main class="reading about-page" id="main-content">
 <section class="profile" aria-labelledby="profile-title">
+<figure class="profile-photo"><img src="photos/portrait.webp" alt="Portrait of Rob McConeghy" width="480" height="480"></figure>
 <h1 id="profile-title">Rob McConeghy</h1>
 <p class="profile-lead">I'm a Rhode Island healthcare data analyst with experience in Medicaid claims, clinical data infrastructure, epidemiology and independent public-data research.</p>
-<p>[TODO: target roles and location/remote]</p>
 <div class="links"><a class="primary-action" href="resume.html">Résumé</a><a href="https://linkedin.com/in/rob-mcconeghy-86894969">LinkedIn ↗</a><a href="https://github.com/rmcconeghy">GitHub ↗</a><a href="mailto:rmcconeghy@gmail.com">Email</a></div>
 </section>
 <section class="impact" aria-labelledby="impact-title">
@@ -71,30 +81,26 @@
 <div class="impact-item"><strong>5M</strong><span>patients in a VA food-insecurity research cohort I assembled</span></div>
 </div>
 </section>
-<section class="about-section" aria-labelledby="approach-title">
+<section class="about-section" id="work-section" aria-labelledby="approach-title">
 <h2 class="section-title" id="approach-title">How I work</h2>
-<p>I've served as the sole analyst on teams, helping shape their analytical direction and translating stakeholder questions into definitions, methods, code, quality checks and findings.</p>
+<figure class="work-photo"><img src="photos/cms-presentation.webp" alt="Rob speaking at a national CMS/MFP meeting at the HCBS Conference podium" width="493" height="850" loading="lazy"><figcaption>Presenting at a national CMS/MFP meeting.</figcaption></figure>
 <p>Take the <a class="textlink" href="../analyses/dialysis-transit/">dialysis map</a>. One bus can stop three times near the same clinic. Counting those stops as three trips would make service look more frequent than it is. I publish my methods so readers can see where decisions like that enter the analysis.</p>
-<p>At the Journal of Visualized Experiments, I edited 60 scientific manuscripts a week. I built Selenium and Ruby automations for editorial work, doubling throughput. [TODO: which editorial steps I chose to automate]</p>
-<p>At two national CMS/MFP meetings, I delivered live Power BI tutorials to more than 100 attendees. [TODO: the reporting problem I chose to teach and how I structured the tutorials] The sessions brought hands-on reporting instruction to a national program audience.</p>
-<p>At the VA, I studied incident delirium in hospitalized veterans. I used a frailty index and multivariable regression to examine the association; the project won an award. [TODO: why I selected the frailty index or a specific modeling decision]</p>
+<p>At Rhode Island Medicaid's Money Follows the Person program, I reconstructed reporting workflows and data pipelines, integrated claims, EVV and GIS data, and automated recurring reports. As a sole analyst, I helped set analytical direction and translated program questions into data definitions, quality checks and usable reports. I also taught <a class="textlink" href="../analyses/power-bi/">Power BI at national CMS/MFP meetings</a>.</p>
 </section>
 <section class="about-section" id="agentic-ai" aria-labelledby="ai-title">
 <h2 class="section-title" id="ai-title">How I use agentic AI</h2>
-<p>I build these independent analyses on Linux using Codex and Claude Code. The <a class="textlink" href="https://github.com/rmcconeghy/White-Oak-Research">GitHub repository ↗</a> records changes to the site, including revisions to chart labels, layouts and regression checks. Python scripts generate the homepage and Writing index from source files; unit tests check publication dates, output and link rebasing. GitHub Actions runs the tests and builds the static site, and a separate workflow captures responsive homepage screenshots and checks chart rendering.</p>
-<p>The public repository does not currently contain an agent instruction file. [TODO: describe agent instruction files, task planning and review practices used outside the public repository]</p>
-<p>For example, the <a class="textlink" href="../analyses/us-healthcare-spending/">U.S. healthcare spending chart</a> starts with archived CMS expenditure ZIP files and a dated BEA GDP deflator extract. A <a class="textlink" href="https://github.com/rmcconeghy/White-Oak-Research/tree/main/research/public-healthcare-scale">Python source workspace ↗</a> produces a year-by-year CSV, adjusts amounts to 2024 dollars and renders responsive figures. The <a class="textlink" href="../analyses/us-healthcare-spending/data/payer-mix-validation.json">validation report</a> records input hashes, source row names and checks across 29 years: payer totals reconcile to national expenditures with zero difference in nominal dollars; the independently summed Other category differs by at most $2 million. The published 2024 total is $5.28 trillion. [TODO: describe exactly where I personally checked the agent's output against the original CMS or BEA source]</p>
-<p>I also write my own essays about AI: <a class="textlink" href="../writing/prior-authorizations-and-ai/">Prior Authorizations and AI</a>, <a class="textlink" href="../writing/ai-for-data-analytics/">AI for Data Analytics</a> and <a class="textlink" href="../writing/llms-medical-diagnoses/">LLMs and Medical Diagnoses</a>.</p>
+<p>I develop these analyses on Linux with Codex and Claude Code, using Git, reproducible scripts and automated tests. For the <a class="textlink" href="../analyses/us-healthcare-spending/">U.S. healthcare spending analysis</a>, Python transforms archived CMS expenditure data and BEA price data into responsive charts. The <a class="textlink" href="../analyses/us-healthcare-spending/data/payer-mix-validation.json">validation report</a> documents source rows, input hashes and reconciliation of payer totals across 29 years.</p>
+<p><a class="textlink" href="https://github.com/rmcconeghy/White-Oak-Research">Source code ↗</a> · <a class="textlink" href="../writing/ai-for-data-analytics/">AI for Data Analytics</a> · <a class="textlink" href="../writing/prior-authorizations-and-ai/">Prior Authorizations and AI</a> · <a class="textlink" href="../writing/llms-medical-diagnoses/">LLMs and Medical Diagnoses</a></p>
 </section>
 <section class="about-section" aria-labelledby="experience-title">
 <h2 class="section-title" id="experience-title">Experience</h2>
 <div class="experience">
-<article class="role"><div><h3>Independent Healthcare Researcher</h3><p class="org">White Oak Research</p><p class="dates">2026–present</p></div><p>Public-data studies on primary care, dialysis access, healthcare spending and Medicaid policy, plus essays on AI and healthcare. <a class="textlink" href="../#analyses">Explore the research.</a></p></article>
-<article class="role"><div><h3>Data &amp; Quality Analyst</h3><p class="org">RI EOHHS · Medicaid / Money Follows the Person</p><p class="dates">2023–2026</p></div><p>Integrated claims, electronic visit verification and GIS data for program utilization, quality and cost analysis. Automated more than 40 reports, partnered with stakeholders on analytical requirements, and delivered <a class="textlink" href="../analyses/power-bi/">Power BI tutorials</a> to over 100 attendees at two national CMS/MFP meetings.</p></article>
-<article class="role"><div><h3>Healthcare Data Analyst</h3><p class="org">Rhode Island Quality Institute</p><p class="dates">2021–2023</p></div><p>Maintained production ETL workflows delivering clinical data to Rhode Island clinicians for approximately one million patients. Produced research extracts, OMOP COVID-19 data for N3C, and HEDIS measures.</p></article>
+<article class="role"><div><h3>Independent Healthcare Researcher</h3><p class="org">White Oak Research</p><p class="dates">2026–present</p></div><p>Independent research on primary care, dialysis access, healthcare spending and Medicaid policy. <a class="textlink" href="../#analyses">Explore the research.</a></p></article>
+<article class="role"><div><h3>Data &amp; Quality Analyst</h3><p class="org">RI EOHHS · Medicaid / Money Follows the Person</p><p class="dates">2023–2026</p></div><p>Medicaid claims analytics, reporting automation, data quality and national Power BI training for over 100 attendees.</p></article>
+<article class="role"><div><h3>Healthcare Data Analyst</h3><p class="org">Rhode Island Quality Institute</p><p class="dates">2021–2023</p></div><p>Production clinical data ETLs, OMOP COVID-19 research extracts for N3C and HEDIS measures.</p></article>
 <article class="role"><div><h3>Emergency Epidemiologist</h3><p class="org">Rhode Island Department of Health</p><p class="dates">2020</p></div><p>Helped digitize COVID-19 case management during the early pandemic response and led approximately five contact tracers.</p></article>
-<article class="role"><div><h3>Health Science Specialist</h3><p class="org">VA Medical Center · Center of Innovation</p><p class="dates">2018–2020</p></div><p>Built a five-million-patient, 200-variable cohort to study food insecurity and modeled outcomes with multivariable regression. Authored an award-winning <a class="textlink" href="../analyses/delirium/">research project on hospital delirium</a> using a frailty index.</p></article>
-<article class="role"><div><h3>Copy Editor</h3><p class="org">Journal of Visualized Experiments</p><p class="dates">2017–2018</p></div><p>Edited 60 scientific manuscripts weekly and built Selenium/Ruby automations that doubled editorial throughput.</p></article>
+<article class="role"><div><h3>Health Science Specialist</h3><p class="org">VA Medical Center · Center of Innovation</p><p class="dates">2018–2020</p></div><p>Large-scale VA cohort construction, multivariable regression and <a class="textlink" href="../analyses/delirium/">award-winning delirium research</a>.</p></article>
+<article class="role"><div><h3>Copy Editor</h3><p class="org">Journal of Visualized Experiments</p><p class="dates">2017–2018</p></div><p>Scientific manuscript editing and editorial automation.</p></article>
 </div>
 <div class="credentials"><p><strong>MS, Pharmacoepidemiology &amp; Pharmacoeconomics</strong> · University of Rhode Island</p><p><strong>BA, Biological Sciences &amp; Music</strong> · University of Chicago</p></div>
 </section>
@@ -109,13 +115,15 @@
 </section>
 <section class="about-section" aria-labelledby="personal-title">
 <h2 class="section-title" id="personal-title">Outside work</h2>
-<p>I'm a husband and father. [TODO: anything I want to share about my family]</p>
-<p>I'm an Eagle Scout and enjoy spending time outdoors. [TODO: favorite outdoor activities]</p>
-<p>Music has been part of my life for a long time. I studied biological sciences and music at the University of Chicago and play piano. [TODO: what I play now and any groups I play with]</p>
-<p>I run tabletop role-playing campaigns as a Dungeon Master. Preparing for a session takes planning, but I also have to adapt to the choices the players make. [TODO: how long I've run games, homebrew or published campaigns, and group size]</p>
-<p>I also enjoy spending time in the workshop. [TODO: what I build]</p>
-<p>[TODO: name the extracurricular organizations and leadership roles]</p>
-<p class="photo-placeholder">[TODO: optional personal photo, with descriptive alt text]</p>
+<p>I'm a husband and father, an Eagle Scout and former Senior Patrol Leader. I enjoy backpacking, canoe camping, mountain climbing and rock climbing, including trips into the White Mountains.</p>
+<p>I studied biological sciences and music at the University of Chicago. I play piano, perform at events and organize and lead the Green Barn Jam, bringing musicians together to play.</p>
+<p>I'm a Game Master and host of tabletop and virtual game nights, from collaborative adventures in the fantasy realms of Faerûn to the hilarity and camaraderie of Jackbox.</p>
+<p>I also enjoy woodworking, including building Adirondack chairs from Matthias Wandel's plans.</p>
+<div class="personal-photos">
+<figure><img src="photos/white-mountains.webp" alt="Rob backpacking beside a mountain lake in the White Mountains" width="675" height="900" loading="lazy"><figcaption>Backpacking in the White Mountains.</figcaption></figure>
+<figure><img src="photos/wedding-piano.webp" alt="Rob playing an electronic piano at a wedding" width="850" height="764" loading="lazy"><figcaption>Performing at a wedding.</figcaption></figure>
+<figure><img src="photos/adirondack.webp" alt="Rob beside a handmade wooden Adirondack chair" width="900" height="506" loading="lazy"><figcaption>Building Matthias Wandel's Adirondack chair design.</figcaption></figure>
+</div>
 </section>
 <section id="contact" class="about-contact" aria-labelledby="contact-title">
 <h2 class="section-title" id="contact-title">Let's connect</h2>

@@ -19,7 +19,7 @@
   <meta name="twitter:image:alt" content="White Oak Research oak leaves artwork">
   <link rel="stylesheet" href="./style.css">
   <link rel="stylesheet" href="./research.css">
-  <link rel="stylesheet" href="./home.css?v=1d57bf365254">
+  <link rel="stylesheet" href="./home.css?v=8ba9162fe895">
   <script type="module" src="./home-charts.js"></script>
 </head>
 <body>
@@ -34,11 +34,12 @@
       <a class="nav-analyses" href="#analyses" aria-current="page">Analyses</a>
       <a class="nav-writing" href="./writing/">Writing</a>
       <a class="nav-about" href="./about/">About</a>
-    <a class="nav-contact" href="./contact/">Contact</a>
+      <a class="nav-contact" href="./contact/">Contact</a>
+      <a href="./about/resume.html">Résumé</a>
     </nav>
   </header>
   <main class="homepage" id="main-content">
-    <section class="home-intro" aria-label="About the researcher"><p>I'm Rob McConeghy, a healthcare data analyst in Rhode Island working with Medicaid claims, clinical data and public health research. I build these independent analyses using agentic AI tools. [TODO: confirm availability line]</p><p><a href="./about/">About me →</a> <a href="./about/resume.html">Résumé →</a></p></section>
+    <section class="home-intro" aria-label="About the researcher"><p>I'm Rob McConeghy, a Rhode Island healthcare data analyst. White Oak Research is my independent research project, built with agentic AI tools.</p></section>
     <section class="top-analyses" id="analyses" aria-label="Featured research">
       <a class="analysis-tile" href="./analyses/us-healthcare-spending/">
         <div class="tile-heading">
@@ -67,7 +68,7 @@
       <a class="analysis-tile" href="./analyses/dialysis-transit/">
         <div class="tile-heading">
           <h2>Dialysis &amp; Public Transit</h2><span class="tile-action" aria-hidden="true">Full analysis <span>→</span></span>
-          <p>On Nov. 17 and 21, 2026, no RIPTA bus trips allowed passengers to get off within 800 m (straight-line distance) of either the Tiverton or Westerly dialysis clinic between 5 and 8 a.m.</p>
+          <p>Tiverton and Westerly had no scheduled bus drop-offs within 800 m on either study day</p>
         </div>
         <div class="tile-chart map-layout">
           <div class="map-graphic dialysis-map" data-chart="dialysis" role="img" aria-label="Rhode Island map with 16 dialysis clinics and RIPTA stops; Tiverton and Westerly highlighted."><span class="chart-loading">Loading clinic map…</span></div>
@@ -80,6 +81,21 @@
           </div>
         </div>
         <div class="tile-caption">Source: CMS dialysis facilities · RIPTA · U.S. Census</div>
+      </a>
+      <a class="analysis-tile" href="./analyses/us-healthcare-spending/">
+        <div class="tile-heading">
+          <h2>U.S. Healthcare at Scale</h2><span class="tile-action" aria-hidden="true">Full analysis <span>→</span></span>
+          <p>Major payers in 2024 · spending in trillions of dollars</p>
+        </div>
+        <div class="tile-chart public-chart" role="img" aria-label="2024 spending in trillions of dollars: private health insurance 1.64, Medicare 1.12, Medicaid 0.932, out-of-pocket 0.557, and VA healthcare 0.118.">
+          <div class="public-row"><span>Private health insurance</span><div class="public-track"><span class="public-bar private" style="--share:82.25%"></span></div><strong>$1.64T</strong></div>
+          <div class="public-row"><span>Medicare</span><div class="public-track"><span class="public-bar medicare" style="--share:55.9%"></span></div><strong>$1.12T</strong></div>
+          <div class="public-row"><span>Medicaid</span><div class="public-track"><span class="public-bar medicaid" style="--share:46.6%"></span></div><strong>$0.932T</strong></div>
+          <div class="public-row"><span>Out-of-pocket</span><div class="public-track"><span class="public-bar pocket" style="--share:27.85%"></span></div><strong>$0.557T</strong></div>
+          <div class="public-row"><span>VA healthcare</span><div class="public-track"><span class="public-bar va" style="--share:5.9%"></span></div><strong>$0.118T</strong></div>
+          <div class="public-axis"><span></span><div><span>$0</span><span>$0.5T</span><span>$1T</span><span>$1.5T</span><span>$2T</span></div><span></span></div>
+        </div>
+        <div class="tile-caption">Source: CMS National Health Expenditure Accounts</div>
       </a>
       <a class="analysis-tile analysis-tile--wide" href="./analyses/medi-cal-enrollment/">
         <div class="tile-heading">

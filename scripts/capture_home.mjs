@@ -40,12 +40,12 @@ try {
       results.push({revision,width,height,errors,...metrics});
       if(revision==="after"){
         const assert=(ok,msg)=>{if(!ok)failures.push(width+"x"+height+": "+msg);};
-        assert(metrics.cards.length===4,"four cards");
-        assert(Math.abs(metrics.cards[3].width-metrics.gridWidth)<1,"Medi-Cal final card spans the grid");
-        assert(metrics.cards[3].y>=Math.max(...metrics.cards.slice(0,3).map(r=>r.bottom))-1,"Medi-Cal follows the three primary tiles");
+        assert(metrics.cards.length===5,"five cards");
+        assert(Math.abs(metrics.cards[4].width-metrics.gridWidth)<1,"Medi-Cal final card spans the grid");
+        assert(metrics.cards[4].y>=Math.max(...metrics.cards.slice(0,4).map(r=>r.bottom))-1,"Medi-Cal follows the four primary tiles");
         assert(metrics.enrollmentChartLoaded,"Medi-Cal chart loaded");
         assert(metrics.columns===(width>=900?2:1),"responsive columns");
-        assert(metrics.cards.slice(0,2).every(r=>Math.abs(r.width-metrics.cards[0].width)<1&&(width<900||Math.abs(r.height-metrics.cards[0].height)<1)),"first two tiles have equal widths and equal desktop heights");
+        assert(metrics.cards.slice(0,4).every(r=>Math.abs(r.width-metrics.cards[0].width)<1&&(width<900||Math.abs(r.height-metrics.cards[0].height)<1)),"four primary tiles have equal widths and equal desktop heights");
         assert(!metrics.horizontalOverflow,"horizontal overflow");
         assert(metrics.minSvgText>=11,"chart text minimum size");
         assert(metrics.chartsLoaded===2,"SVG charts loaded");
