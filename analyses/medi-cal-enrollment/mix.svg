@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 320" font-family="Arial, sans-serif">
   <rect width="460" height="320" rx="12" fill="#faf8f1"/>
   <text x="20" y="28" fill="#48635e" font-size="14" font-weight="700" text-anchor="start">01   /   MEDI-CAL ENROLLMENT</text>
-  <text x="20" y="59" fill="#203f38" font-size="21" font-weight="700" text-anchor="start">Fee-for-service could reach 2.71M</text>
+  <text x="20" y="59" fill="#203f38" font-size="21" font-weight="700" text-anchor="start">2M shift to fee-for-service in 2027</text>
   <text x="48" y="272" fill="#48635e" font-size="14" font-weight="400" text-anchor="end">0M</text>
   <rect x="56" y="267" width="382" height="1" fill="#cfdad2"/>
   <text x="48" y="228" fill="#48635e" font-size="14" font-weight="400" text-anchor="end">4M</text>
@@ -21,12 +21,9 @@
   <text x="247" y="293" fill="#48635e" font-size="14" font-weight="400" text-anchor="middle">2020</text>
   <text x="343" y="293" fill="#48635e" font-size="14" font-weight="400" text-anchor="middle">2025</text>
   <text x="438" y="293" fill="#48635e" font-size="14" font-weight="400" text-anchor="middle">2030</text>
-  <rect x="381" y="106" width="57" height="131" fill="#20584e"/>
-  <rect x="381" y="237" width="57" height="22" fill="#4166a0"/>
-  <rect x="381" y="259" width="57" height="8" fill="#ad481e"/>
-<path d="M381 97V271" stroke="#faf8f1" stroke-width="2" stroke-dasharray="4 3"/>  <text x="404" y="86" fill="#203f38" font-size="15" font-weight="700" text-anchor="middle">Modeled</text>
+  <path fill="#20584e" d="M381 106.42L438 135V242.51L381 237.21Z"/><path fill="#ad481e" d="M381 237.21L438 242.51V267H381Z"/>
+  <text x="404" y="86" fill="#203f38" font-size="15" font-weight="700" text-anchor="middle">Modeled</text>
   <text x="169" y="173" fill="white" font-size="16" font-weight="700" text-anchor="start">Managed care (MCP)</text>
   <text x="64" y="255" fill="white" font-size="15" font-weight="700" text-anchor="start">FFS</text>
-  <text x="410" y="252" fill="white" font-size="15" font-weight="700" text-anchor="middle">2.71M</text>
   <text x="346" y="225" fill="white" font-size="15" font-weight="700" text-anchor="end">Jan 2027</text>
-<path d="M350 219L385 232M378 232H385V225" fill="none" stroke="white" stroke-width="2"/></svg>
+<path d="M350 219L390 238M383 238H390V231" fill="none" stroke="white" stroke-width="2"/></svg>
