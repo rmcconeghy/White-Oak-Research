@@ -30,8 +30,11 @@
       <h2 id="scenarios">How large could fee-for-service become?</h2>
       <p>DHCS estimated in September 2026 that approximately two million members would transfer on January 1, 2027. Adding that cohort to the latest final FFS count (708,180 in September 2025) implies approximately <strong>2.71 million FFS members, or 3.8 times the reference count</strong>, before subsequent enrollment changes. This is an illustrative scale estimate, not a prediction of the actual January count.</p>
       <figure class="enrollment-figure">
-        <picture><source media="(max-width:650px)" srcset="ffs-scenarios-mobile.svg?v=20261207b"><img src="ffs-scenarios.svg?v=20261207b" alt="Final FFS enrollment declines through September 2025. Three illustrative scenarios jump to 2.71 million in January 2027 and diverge to 1.55–2.42 million by January 2030."></picture>
-        <figcaption>Solid: final monthly DHCS counts through September 2025. Dotted gray-green: preliminary November 2025–October 2026 counts (October 2025 is missing). The January 2027 step adds the estimated transfer to the fixed September 2025 reference; it is not a change observed in the data. Dashed lines show hypothetical annual net exits (5%, 15% or 25%) from the transferred cohort, with the other FFS population held constant. The shaded region spans selected scenarios, not a statistical confidence interval.</figcaption>
+        <div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center">
+          <img style="flex:1 1 350px;min-width:0;width:100%;height:auto" src="mix.svg" alt="September 2025 to modeled January 2027, FFS rises from 708,180 to 2.71 million (4.9% to 18.6% of the two groups). Managed care falls from 13.89 to 11.89 million.">
+          <img style="flex:1 1 350px;min-width:0;width:100%;height:auto" src="paths.svg" alt="Starting at 2.71 million in January 2027, total FFS reaches 2.42, 1.94 or 1.55 million in January 2030 at annual net exit rates of 5%, 15% or 25% among transferred members.">
+        </div>
+        <figcaption>The left chart moves 2 million people from managed care to FFS while holding combined enrollment fixed. The right chart follows total FFS enrollment. Each January, the model reduces the remaining transferred group by the indicated percentage. People leaving FFS may move to managed care or leave Medi-Cal, so later MCP counts cannot be inferred.</figcaption>
       </figure>
       <div style="overflow-x:auto">
       <table>
@@ -45,7 +48,7 @@
         </tbody>
       </table>
       </div>
-      <p><strong>Model:</strong> FFS(y) = 708,180 + 2,000,000 × (1 − r)<sup>y − 2027</sup>, where r is the hypothetical annual net reduction in the transferred cohort remaining in FFS. The three rates are sensitivity assumptions, not empirical estimates; no scenario is assigned a probability. Net exits can reflect eligibility changes, disenrollment, or a move to another delivery system, and are not synonymous with loss of coverage. The non-transition FFS population is held constant, and other policy changes and new enrollment are not separately modeled. The flat no-transition reference is illustrative, not a causal counterfactual estimate.</p>
+      <p><strong>Model:</strong> FFS(y) = 708,180 + 2,000,000 × (1 − r)<sup>y − 2027</sup>, where r is the hypothetical annual net reduction in the transferred cohort remaining in FFS. The three rates are sensitivity assumptions, not empirical estimates; no scenario is assigned a probability. Net exits can reflect eligibility changes, disenrollment, or a move to another delivery system, and are not synonymous with loss of coverage. The non-transition FFS population is held constant, and other policy changes and new enrollment are not separately modeled.</p>
       <p><strong>Baseline uncertainty:</strong> September 2025 is the latest final month in this release. Preliminary April and October 2026 counts are 745,220 and 422,806; using these instead would give 2.75 million and 2.42 million immediately after the same assumed transfer. Actual January 2027 counts will depend on the eligible cohort, enrollment changes and reporting revisions. The aggregate historical data cannot identify the affected members.</p>
       <p><a href="https://www.dhcs.ca.gov/dhcs-behavioral-health-stakeholder-advisory-committee/september-22-2026-ad-hoc-sac-bh-sac-joint-meeting-summary/">Source for transfer estimate: DHCS September 22, 2026 stakeholder meeting summary</a>.</p>
     </section>
