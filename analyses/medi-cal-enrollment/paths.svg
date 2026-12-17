@@ -1,36 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 320" font-family="Arial, sans-serif">
-  <rect width="440" height="320" rx="12" fill="#faf8f1"/>
-  <text x="20" y="33" fill="#253e37" font-size="21" font-weight="700" text-anchor="start">How many could be in FFS by 2030?</text>
-  <text x="20" y="57" fill="#50645f" font-size="15" font-weight="400" text-anchor="start">Each line assumes a different annual net exit rate</text>
-  <text x="20" y="77" fill="#50645f" font-size="15" font-weight="400" text-anchor="start">among transferred members still in FFS.</text>
-  <text x="50" y="265" fill="#50645f" font-size="14" font-weight="400" text-anchor="end">1.5M</text>
-  <path d="M58 260H420" stroke="#d6dcd5"/>
-  <text x="50" y="207" fill="#50645f" font-size="14" font-weight="400" text-anchor="end">2.0M</text>
-  <path d="M58 202H420" stroke="#d6dcd5"/>
-  <text x="50" y="149" fill="#50645f" font-size="14" font-weight="400" text-anchor="end">2.5M</text>
-  <path d="M58 144H420" stroke="#d6dcd5"/>
-  <text x="62" y="285" fill="#253e37" font-size="15" font-weight="600" text-anchor="middle">2027</text>
-  <text x="139" y="285" fill="#253e37" font-size="15" font-weight="600" text-anchor="middle">2028</text>
-  <text x="216" y="285" fill="#253e37" font-size="15" font-weight="600" text-anchor="middle">2029</text>
-  <text x="293" y="285" fill="#253e37" font-size="15" font-weight="600" text-anchor="middle">2030</text>
-  <polyline points="62,120 139,131 216,142 293,153" fill="none" stroke="#21594e" stroke-width="3.5"/>
-  <circle cx="62" cy="120" r="4" fill="#21594e"/>
-  <circle cx="139" cy="131" r="4" fill="#21594e"/>
-  <circle cx="216" cy="142" r="4" fill="#21594e"/>
-  <circle cx="293" cy="153" r="4" fill="#21594e"/>
-  <text x="308" y="158" fill="#21594e" font-size="16" font-weight="700" text-anchor="start">5% · 2.42M</text>
-  <polyline points="62,120 139,155 216,184 293,209" fill="none" stroke="#405f9c" stroke-width="3.5"/>
-  <circle cx="62" cy="120" r="4" fill="#405f9c"/>
-  <circle cx="139" cy="155" r="4" fill="#405f9c"/>
-  <circle cx="216" cy="184" r="4" fill="#405f9c"/>
-  <circle cx="293" cy="209" r="4" fill="#405f9c"/>
-  <text x="308" y="214" fill="#405f9c" font-size="16" font-weight="700" text-anchor="start">15% · 1.94M</text>
-  <polyline points="62,120 139,178 216,221 293,254" fill="none" stroke="#a74a21" stroke-width="3.5"/>
-  <circle cx="62" cy="120" r="4" fill="#a74a21"/>
-  <circle cx="139" cy="178" r="4" fill="#a74a21"/>
-  <circle cx="216" cy="221" r="4" fill="#a74a21"/>
-  <circle cx="293" cy="254" r="4" fill="#a74a21"/>
-  <text x="308" y="259" fill="#a74a21" font-size="16" font-weight="700" text-anchor="start">25% · 1.55M</text>
-  <text x="62" y="104" fill="#253e37" font-size="16" font-weight="700" text-anchor="start">2.71M</text>
-  <text x="20" y="307" fill="#50645f" font-size="14" font-weight="400" text-anchor="start">January FFS enrollment · Illustrative scenarios</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 380" font-family="Arial, sans-serif">
+  <rect width="460" height="380" rx="12" fill="#faf8f1"/>
+  <text x="20" y="28" fill="#48635e" font-size="14" font-weight="700" text-anchor="start">02   /   JANUARY 1, 2027     MODELED TRANSFER</text>
+  <text x="20" y="59" fill="#203f38" font-size="21" font-weight="700" text-anchor="start">2 million shift from managed care to FFS</text>
+  <text x="20" y="84" fill="#203f38" font-size="16" font-weight="400" text-anchor="start">Members with unsatisfactory immigration status (UIS)</text>
+  <text x="20" y="104" fill="#203f38" font-size="16" font-weight="400" text-anchor="start">would make up 74% of FFS after the switch.</text>
+  <text x="20" y="139" fill="#203f38" font-size="16" font-weight="700" text-anchor="start">Sep 2025 · Final</text>
+  <text x="440" y="139" fill="#ad481e" font-size="16" font-weight="700" text-anchor="end">708K in FFS</text>
+  <rect x="20" y="149" width="400" height="33" fill="#20584e"/>
+  <rect x="420" y="149" width="20" height="33" fill="#ad481e"/>
+  <text x="31" y="171" fill="white" font-size="16" font-weight="700" text-anchor="start">13.89M in MCP</text>
+  <text x="20" y="227" fill="#203f38" font-size="16" font-weight="700" text-anchor="start">Jan 2027 · Modeled</text>
+  <text x="440" y="227" fill="#ad481e" font-size="16" font-weight="700" text-anchor="end">2.71M in FFS</text>
+  <rect x="20" y="237" width="342" height="33" fill="#20584e"/>
+  <rect x="420" y="237" width="20" height="33" fill="#ad481e"/>
+  <text x="31" y="259" fill="white" font-size="16" font-weight="700" text-anchor="start">11.89M in MCP</text>
+  <rect x="362" y="237" width="58" height="33" fill="#4166a0"/>
+  <text x="391" y="259" fill="white" font-size="16" font-weight="700" text-anchor="middle">2M</text>
+<path fill="#4166a0" opacity=".22" d="M362 182H420V200L391 217L362 200Z"/><path fill="#4166a0" d="M389 187H393V201H400L391 210L382 201H389Z"/>  <rect x="20" y="286" width="13" height="13" fill="#4166a0"/>
+  <text x="40" y="298" fill="#4166a0" font-size="15" font-weight="700" text-anchor="start">UIS transfer to FFS</text>
+  <rect x="232" y="286" width="13" height="13" fill="#ad481e"/>
+  <text x="252" y="298" fill="#ad481e" font-size="15" font-weight="700" text-anchor="start">Existing FFS · 708K</text>
+  <text x="20" y="333" fill="#203f38" font-size="16" font-weight="700" text-anchor="start">Jan 2030  /  If enrollment holds steady</text>
+  <text x="20" y="358" fill="#48635e" font-size="16" font-weight="400" text-anchor="start">11.89M in managed care  ·  2.71M in fee-for-service</text>
 </svg>
