@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 320" font-family="Arial, sans-serif">
+  <rect width="440" height="320" rx="12" fill="#faf8f1"/>
+  <text x="20" y="33" fill="#253e37" font-size="21" font-weight="700" text-anchor="start">The shift from managed care to FFS</text>
+  <text x="20" y="57" fill="#50645f" font-size="15" font-weight="400" text-anchor="start">About 2 million members would switch on Jan 1, 2027.</text>
+  <text x="20" y="94" fill="#253e37" font-size="16" font-weight="700" text-anchor="start">Sep 2025 · Final</text>
+  <rect x="20" y="104" width="400" height="24" fill="#21594e"/>
+  <rect x="20" y="104" width="19.6" height="24" fill="#a74a21"/>
+  <text x="20" y="149" fill="#a74a21" font-size="16" font-weight="700" text-anchor="start">FFS  708K · 4.9%</text>
+  <text x="420" y="149" fill="#21594e" font-size="16" font-weight="700" text-anchor="end">MCP  13.89M · 95.1%</text>
+  <text x="20" y="194" fill="#253e37" font-size="16" font-weight="700" text-anchor="start">Jan 2027 · Modeled</text>
+  <rect x="20" y="204" width="400" height="24" fill="#21594e"/>
+  <rect x="20" y="204" width="74.4" height="24" fill="#a74a21"/>
+  <text x="20" y="249" fill="#a74a21" font-size="16" font-weight="700" text-anchor="start">FFS  2.71M · 18.6%</text>
+  <text x="420" y="249" fill="#21594e" font-size="16" font-weight="700" text-anchor="end">MCP  11.89M · 81.4%</text>
+  <text x="20" y="284" fill="#50645f" font-size="14" font-weight="400" text-anchor="start">FFS = fee-for-service  ·  MCP = managed care plan</text>
+  <text x="20" y="305" fill="#50645f" font-size="14" font-weight="400" text-anchor="start">Shares include only these two groups. Total held fixed.</text>
+</svg>
