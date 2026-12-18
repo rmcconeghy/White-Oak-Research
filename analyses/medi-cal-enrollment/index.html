@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Medi-Cal enrollment history and illustrative fee-for-service scenarios for the January 2027 policy transition.">
+  <meta name="description" content="Medi-Cal enrollment history and a fee-for-service enrollment model for the January 2027 policy transition.">
   <title>Medi-Cal’s Fee-for-Service Reversal | White Oak Research</title>
   <link rel="stylesheet" href="../../style.css">
   <link rel="stylesheet" href="../../research.css">
@@ -25,27 +25,35 @@
   <main class="study enrollment-study" id="main-content">
     <a class="back" href="../../#analyses">← All analyses</a>
     <h1>Medi-Cal’s Fee-for-Service Reversal</h1>
-    <p class="enrollment-lead">After years of moving toward managed care, California is preparing to transfer approximately <strong>two million Medi-Cal members</strong> with unsatisfactory immigration status (UIS) to fee-for-service on January 1, 2027, under new federal requirements. The change concerns delivery system, not automatic loss of coverage. How large could the FFS system become, and what does that mean for access to care?</p>
+    <p class="enrollment-lead">By September 2025, managed care plans (MCPs) covered 95% of Medi-Cal members. On January 1, 2027, California plans to move <strong>about 2 million existing members</strong> from those plans to fee-for-service (FFS), where Medi-Cal pays providers directly.</p>
     <section aria-labelledby="scenarios">
       <h2 id="scenarios">How large could fee-for-service become?</h2>
-      <p>DHCS estimated in September 2026 that approximately two million members would transfer on January 1, 2027. Adding that cohort to the latest final FFS count (708,180 in September 2025) implies approximately <strong>2.71 million FFS members, or 3.8 times the reference count</strong>, before subsequent enrollment changes. This is an illustrative scale estimate, not a prediction of the actual January count.</p>
+      <p>California’s Department of Health Care Services (DHCS) calls the affected group members with “unsatisfactory immigration status” (UIS). It includes undocumented people and some lawful permanent residents in the federal waiting period. <a href="https://www.dhcs.ca.gov/wp-content/uploads/2026/08/Fee-for-Service-Transition-Provider-FAQ.pdf">DHCS says the switch itself leaves eligibility unchanged</a>.</p>
       <figure class="enrollment-figure">
-        <picture><source media="(max-width:650px)" srcset="ffs-scenarios-mobile.svg?v=20261207b"><img src="ffs-scenarios.svg?v=20261207b" alt="Final FFS enrollment declines through September 2025. Three illustrative scenarios jump to 2.71 million in January 2027 and diverge to 1.55–2.42 million by January 2030."></picture>
-        <figcaption>Solid: final monthly DHCS counts through September 2025. Dotted gray-green: preliminary November 2025–October 2026 counts (October 2025 is missing). The January 2027 step adds the estimated transfer to the fixed September 2025 reference; it is not a change observed in the data. Dashed lines show hypothetical annual net exits (5%, 15% or 25%) from the transferred cohort, with the other FFS population held constant. The shaded region spans selected scenarios, not a statistical confidence interval.</figcaption>
+        <div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center">
+          <img style="flex:1 1 350px;min-width:0;width:100%;height:auto" src="mix.svg?v=20261217d" alt="Monthly Medi-Cal enrollment from 2010 through 2026. A modeled January 2027 transfer of 2 million members raises FFS from 708,180 to 2.71 million before it declines to 2.23 million in 2030.">
+          <img style="flex:1 1 350px;min-width:0;width:100%;height:auto" src="paths.svg?v=20261217d" alt="If total enrollment falls to 12 million, managed care falls from 11.89M to 9.77M (scenario range 9.29–10.26M) and FFS from 2.71M to 2.23M (1.74–2.71M). Each series has its own scale.">
+        </div>
+        <figcaption>The lighter areas show preliminary data from November 2025 through October 2026. October 2025 is missing. The model starts from September 2025, the last final month. Moving 2 million people from managed care to FFS raises the FFS share from 4.9% to 18.6%. The transferred group accounts for 74% of the resulting FFS population.</figcaption>
       </figure>
+      <h3>Why would both counts fall after 2027?</h3>
+      <p>The transfer changes how people receive care. The decline comes from a separate assumption about total enrollment. In its <a href="https://lao.ca.gov/Publications/Report/5092">November 2025 Medi-Cal fiscal outlook</a>, California’s Legislative Analyst’s Office projected nearly 12 million members in fiscal year 2029–30, citing demographic trends and policy changes. White Oak uses 12 million as an approximate January 2030 endpoint and spreads the decline evenly over three years. The state’s fiscal-year estimate does not specify January counts or this delivery-system split.</p>
+      <p>The central lines keep each system’s share of enrollment constant after the transfer. Under that assumption, both systems shrink by 17.8% over three years. The charts use different vertical scales so readers can see changes in the smaller FFS population.</p>
       <div style="overflow-x:auto">
-      <table>
-        <caption>Illustrative statewide FFS enrollment under three annual net-exit assumptions</caption>
-        <thead><tr><th scope="col">Date</th><th scope="col">5% exits</th><th scope="col">15% exits</th><th scope="col">25% exits</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Jan 2027</th><td>2,708,180</td><td>2,708,180</td><td>2,708,180</td></tr>
-          <tr><th scope="row">Jan 2028</th><td>2,608,180</td><td>2,408,180</td><td>2,208,180</td></tr>
-          <tr><th scope="row">Jan 2029</th><td>2,513,180</td><td>2,153,180</td><td>1,833,180</td></tr>
-          <tr><th scope="row">Jan 2030</th><td>2,422,930</td><td>1,936,430</td><td>1,551,930</td></tr>
-        </tbody>
-      </table>
+        <table>
+          <caption>White Oak projections in millions of members, rounded independently</caption>
+          <thead><tr><th scope="col">January</th><th scope="col">Total</th><th scope="col">Managed care (range)</th><th scope="col">FFS (range)</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">2027</th><td>14.60</td><td>11.89</td><td>2.71</td></tr>
+            <tr><th scope="row">2028</th><td>13.73</td><td>11.18 (11.02–11.35)</td><td>2.55 (2.39–2.71)</td></tr>
+            <tr><th scope="row">2029</th><td>12.87</td><td>10.48 (10.16–10.80)</td><td>2.39 (2.07–2.71)</td></tr>
+            <tr><th scope="row">2030</th><td>12.00</td><td>9.77 (9.29–10.26)</td><td>2.23 (1.74–2.71)</td></tr>
+          </tbody>
+        </table>
       </div>
-      <p><strong>Model:</strong> FFS(y) = 708,180 + 2,000,000 × (1 − r)<sup>y − 2027</sup>, where r is the hypothetical annual net reduction in the transferred cohort remaining in FFS. The three rates are sensitivity assumptions, not empirical estimates; no scenario is assigned a probability. Net exits can reflect eligibility changes, disenrollment, or a move to another delivery system, and are not synonymous with loss of coverage. The non-transition FFS population is held constant, and other policy changes and new enrollment are not separately modeled. The flat no-transition reference is illustrative, not a causal counterfactual estimate.</p>
+      <p><strong>How to read the shading</strong></p>
+      <p>The central case assigns FFS 18.6% of the statewide decline, its starting share. The outer cases assign it zero or twice its starting share (37.1%), with managed care absorbing the rest. These are illustrative sensitivity tests. They carry no statistical confidence level and leave the statewide total fixed for each year.</p>
+      <p>For example, if FFS holds at 2.71 million in 2030, managed care falls to 9.29 million. If FFS falls to 1.74 million, managed care ends at 10.26 million. Pair the high end of one band with the low end of the other. Actual enrollment could fall outside both bands if statewide enrollment or the split differs from these assumptions.</p>
       <p><strong>Baseline uncertainty:</strong> September 2025 is the latest final month in this release. Preliminary April and October 2026 counts are 745,220 and 422,806; using these instead would give 2.75 million and 2.42 million immediately after the same assumed transfer. Actual January 2027 counts will depend on the eligible cohort, enrollment changes and reporting revisions. The aggregate historical data cannot identify the affected members.</p>
       <p><a href="https://www.dhcs.ca.gov/dhcs-behavioral-health-stakeholder-advisory-committee/september-22-2026-ad-hoc-sac-bh-sac-joint-meeting-summary/">Source for transfer estimate: DHCS September 22, 2026 stakeholder meeting summary</a>.</p>
     </section>
@@ -53,7 +61,7 @@
     <section aria-labelledby="why">
       <h2 id="why">Why this matters</h2>
       <p>The change shifts responsibility from managed care plans toward a direct provider-payment system. Providers need to participate in FFS, patients need to find participating providers, and care coordination and continuity must be maintained as claims administration changes. A larger FFS population does not imply a proportional increase in visits or expenditures: utilization, provider access and service mix matter.</p>
-      <p>For operational planning, the key measures are FFS enrollment by county, active provider capacity, appointment access, continuity for high-risk patients, claims volume and processing time, and avoidable emergency utilization. The scenario range gives a starting point for capacity planning; actual enrollment and claims should be tracked against it after implementation.</p>
+      <p>For operational planning, the key measures are FFS enrollment by county, active provider capacity, appointment access, continuity for high-risk patients, claims volume and processing time, and avoidable emergency utilization. After implementation, compare actual FFS enrollment and claims with the transfer estimate.</p>
       <p><a href="https://www.dhcs.ca.gov/coverage-ambassadors/medi-cal-changes-toolkit/fee-for-service-transition-faq-for-providers/">DHCS provider transition FAQ</a> · <a href="https://www.dhcs.ca.gov/coverage-ambassadors/medi-cal-changes-toolkit/fee-for-service-transition-fact-sheet/">Transition fact sheet</a>.</p>
     </section>
 

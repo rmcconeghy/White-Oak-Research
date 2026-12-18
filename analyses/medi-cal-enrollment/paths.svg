@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 320" font-family="Arial, sans-serif">
+  <rect width="460" height="320" rx="12" fill="#faf8f1"/>
+    <text x="20" y="28" fill="#48635e" font-size="14" font-weight="700" text-anchor="start">02   /   JANUARY PROJECTIONS</text>
+  <text x="20" y="57" fill="#203f38" font-size="21" font-weight="700" text-anchor="start">If enrollment falls to 12M by 2030</text>
+<path d="M79 88V250" stroke="#d4dbd4"/>  <text x="79" y="272" fill="#48635e" font-size="14" font-weight="700" text-anchor="middle">2027</text>
+<path d="M167 88V250" stroke="#d4dbd4"/>  <text x="167" y="272" fill="#48635e" font-size="14" font-weight="700" text-anchor="middle">2028</text>
+<path d="M255 88V250" stroke="#d4dbd4"/>  <text x="255" y="272" fill="#48635e" font-size="14" font-weight="700" text-anchor="middle">2029</text>
+<path d="M343 88V250" stroke="#d4dbd4"/>  <text x="343" y="272" fill="#48635e" font-size="14" font-weight="700" text-anchor="middle">2030</text>
+  <text x="355" y="132.78" fill="#48635e" font-size="13" font-weight="400" text-anchor="start">10.26M</text>
+  <text x="355" y="171.78" fill="#48635e" font-size="13" font-weight="400" text-anchor="start">9.29M</text>
+  <text x="20" y="82" fill="#20584e" font-size="16" font-weight="700" text-anchor="start">Managed care</text>
+  <text x="69" y="102" fill="#20584e" font-size="15" font-weight="700" text-anchor="end">11.89M</text>
+  <text x="355" y="152.78" fill="#20584e" font-size="17" font-weight="700" text-anchor="start">9.77M</text>
+<polygon fill="#20584e" opacity=".23" points="79,97 167,110.07 255,123.14 343,136.22 343,159.35 255,138.57 167,117.78 79,97"/><polyline points="79,97 167,113.93 255,130.86 343,147.78" stroke="#20584e" stroke-width="3" fill="none"/>
+<circle cx="79" cy="97" r="4" fill="#20584e"/>
+<circle cx="167" cy="113.93" r="4" fill="#20584e"/>
+<circle cx="255" cy="130.86" r="4" fill="#20584e"/>
+<circle cx="343" cy="147.78" r="4" fill="#20584e"/>
+  <text x="355" y="201.99" fill="#48635e" font-size="13" font-weight="400" text-anchor="start">2.71M</text>
+  <text x="355" y="240.99" fill="#48635e" font-size="13" font-weight="400" text-anchor="start">1.74M</text>
+  <text x="20" y="175" fill="#ad481e" font-size="16" font-weight="700" text-anchor="start">Fee-for-service</text>
+  <text x="69" y="195" fill="#ad481e" font-size="15" font-weight="700" text-anchor="end">2.71M</text>
+  <text x="355" y="221.99" fill="#ad481e" font-size="17" font-weight="700" text-anchor="start">2.23M</text>
+<polygon fill="#ad481e" opacity=".23" points="79,190 167,190 255,190 343,190 343,243.98 255,225.99 167,207.99 79,190"/><polyline points="79,190 167,199 255,207.99 343,216.99" stroke="#ad481e" stroke-width="3" fill="none"/>
+<circle cx="79" cy="190" r="4" fill="#ad481e"/>
+<circle cx="167" cy="199" r="4" fill="#ad481e"/>
+<circle cx="255" cy="207.99" r="4" fill="#ad481e"/>
+<circle cx="343" cy="216.99" r="4" fill="#ad481e"/>
+  <text x="230" y="302" fill="#48635e" font-size="15" font-weight="400" text-anchor="middle">Shading shows scenario ranges · Scales differ</text>
+</svg>
