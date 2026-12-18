@@ -30,7 +30,7 @@ jobs:
       - name: Prepare static site
         run: |
           mkdir _site
-          rsync -a --exclude='.git/' --exclude='.github/' --exclude='scripts/' --exclude='tests/' --exclude='__pycache__/' --exclude='_site/' --exclude='README.md' --exclude='WRITING.md' ./ _site/
+          rsync -a --exclude='/analyses/medi-cal-enrollment/' --exclude='.git/' --exclude='.github/' --exclude='scripts/' --exclude='tests/' --exclude='__pycache__/' --exclude='_site/' --exclude='README.md' --exclude='WRITING.md' ./ _site/
       - name: Upload Pages artifact
         if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
